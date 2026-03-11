@@ -84,6 +84,13 @@ twig-ast/
 4. 测试脚本 2.php 
 
 
+## 测试
+```bash
+go test -run TestDiffAST$ ./tests
+ok      github.com/weaweawe01/twig-ast/tests    0.077s
+
+go test -run TestDiffASTtwig$ ./tests
+ok      github.com/weaweawe01/twig-ast/tests    0.128s
 
 ## 许可证
 
