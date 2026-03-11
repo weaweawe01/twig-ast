@@ -77,6 +77,14 @@ twig-ast/
 - **diff 集**（146 个用例）— 针对单一语言特性的聚焦测试
 - **twig_code 集**（287 个用例）— 涵盖复杂实际场景的综合测试
 
+## PHP基准
+1. PHP版本 8.5.2
+2. Twig版本 3.x
+3. 运行环境：Debian GNU/Linux 12 (bookworm) x86_64
+4. 测试脚本 2.php 
+
+
+
 ## 许可证
 
 Apache License 2.0
