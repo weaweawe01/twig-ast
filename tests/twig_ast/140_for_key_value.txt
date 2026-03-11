@@ -1,0 +1,101 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\ForNode
+                   tag: for
+                   attributes:
+                     with_loop: false
+                   nodes:
+                     key_target: Twig\Node\Expression\Variable\AssignContextVariable
+                                   attributes:
+                                     name: \Closure
+                                     ignore_strict_check: false
+                                     always_defined: true
+                     value_target: Twig\Node\Expression\Variable\AssignContextVariable
+                                     attributes:
+                                       name: 'value'
+                                       ignore_strict_check: false
+                                       always_defined: true
+                     seq: Twig\Node\Expression\Variable\ContextVariable
+                            attributes:
+                              name: \Closure
+                              ignore_strict_check: false
+                              always_defined: false
+                     body: Twig\Node\Nodes
+                             nodes:
+                               0: Twig\Node\Nodes
+                                    nodes:
+                                      0: Twig\Node\PrintNode
+                                           nodes:
+                                             expr: Twig\Node\Expression\FilterExpression
+                                                     attributes:
+                                                       name: 'escape'
+                                                       type: 'filter'
+                                                       twig_callable: Twig\TwigFilter(escape)
+                                                     nodes:
+                                                       node: Twig\Node\Expression\Variable\ContextVariable
+                                                               attributes:
+                                                                 name: \Closure
+                                                                 ignore_strict_check: false
+                                                                 always_defined: true
+                                                       filter: Twig\Node\Expression\ConstantExpression
+                                                                 attributes:
+                                                                   value: 'escape'
+                                                       arguments: Twig\Node\Nodes
+                                                                    nodes:
+                                                                      0: Twig\Node\Expression\ConstantExpression
+                                                                           attributes:
+                                                                             value: 'html'
+                                                                      1: Twig\Node\Expression\ConstantExpression
+                                                                           attributes:
+                                                                             value: NULL
+                                                                      2: Twig\Node\Expression\ConstantExpression
+                                                                           attributes:
+                                                                             value: true
+                                      1: Twig\Node\TextNode
+                                           attributes:
+                                             data: ': '
+                                      2: Twig\Node\PrintNode
+                                           nodes:
+                                             expr: Twig\Node\Expression\FilterExpression
+                                                     attributes:
+                                                       name: 'escape'
+                                                       type: 'filter'
+                                                       twig_callable: Twig\TwigFilter(escape)
+                                                     nodes:
+                                                       node: Twig\Node\Expression\Variable\ContextVariable
+                                                               attributes:
+                                                                 name: 'value'
+                                                                 ignore_strict_check: false
+                                                                 always_defined: true
+                                                       filter: Twig\Node\Expression\ConstantExpression
+                                                                 attributes:
+                                                                   value: 'escape'
+                                                       arguments: Twig\Node\Nodes
+                                                                    nodes:
+                                                                      0: Twig\Node\Expression\ConstantExpression
+                                                                           attributes:
+                                                                             value: 'html'
+                                                                      1: Twig\Node\Expression\ConstantExpression
+                                                                           attributes:
+                                                                             value: NULL
+                                                                      2: Twig\Node\Expression\ConstantExpression
+                                                                           attributes:
+                                                                             value: true
+                               1: Twig\Node\ForLoopNode
+                                    attributes:
+                                      with_loop: false
+                                      ifexpr: false
+                                      else: false
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

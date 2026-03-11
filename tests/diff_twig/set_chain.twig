@@ -1,0 +1,7 @@
+{# Set with expression #}
+{% set foo = 'bar' ~ 'baz' %}
+{% set foo = 1 + 2 * 3 %}
+{% set foo = (a > b) ? "yes" : "no" %}
+{% set foo = items|join(',') %}
+{% set foo = user.name|upper %}
+{{ foo }}

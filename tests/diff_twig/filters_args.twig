@@ -1,0 +1,8 @@
+{# Filters with arguments #}
+{{ name|slice(0, 5) }}
+{{ name|replace('foo', 'bar') }}
+{{ name|format('arg1', 'arg2') }}
+{{ list|join(', ') }}
+{{ list|first }}
+{{ list|last }}
+{{ name|default('default_value') }}

@@ -1,0 +1,57 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   nodes:
+                     0: Twig\Node\BlockReferenceNode
+                          tag: block
+                          attributes:
+                            name: \Closure
+                     1: Twig\Node\BlockReferenceNode
+                          tag: block
+                          attributes:
+                            name: 'content'
+                     2: Twig\Node\BlockReferenceNode
+                          tag: block
+                          attributes:
+                            name: 'footer'
+    blocks: Twig\Node\Nodes
+              nodes:
+                header: Twig\Node\BodyNode
+                          nodes:
+                            0: Twig\Node\BlockNode
+                                 attributes:
+                                   name: \Closure
+                                 nodes:
+                                   body: Twig\Node\TextNode
+                                           attributes:
+                                             data: \Closure
+                content: Twig\Node\BodyNode
+                           nodes:
+                             0: Twig\Node\BlockNode
+                                  attributes:
+                                    name: 'content'
+                                  nodes:
+                                    body: Twig\Node\TextNode
+                                            attributes:
+                                              data: 'Content'
+                footer: Twig\Node\BodyNode
+                          nodes:
+                            0: Twig\Node\BlockNode
+                                 attributes:
+                                   name: 'footer'
+                                 nodes:
+                                   body: Twig\Node\TextNode
+                                           attributes:
+                                             data: 'Footer'
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

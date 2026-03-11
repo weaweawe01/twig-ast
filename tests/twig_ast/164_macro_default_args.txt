@@ -1,0 +1,181 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\EmptyNode
+                   tag: macro
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\Nodes
+              nodes:
+                button: Twig\Node\MacroNode
+                          attributes:
+                            name: 'button'
+                          nodes:
+                            body: Twig\Node\BodyNode
+                                    nodes:
+                                      0: Twig\Node\Nodes
+                                           nodes:
+                                             0: Twig\Node\TextNode
+                                                  attributes:
+                                                    data: '<button type="'
+                                             1: Twig\Node\PrintNode
+                                                  nodes:
+                                                    expr: Twig\Node\Expression\FilterExpression
+                                                            attributes:
+                                                              name: 'escape'
+                                                              type: 'filter'
+                                                              twig_callable: Twig\TwigFilter(escape)
+                                                            nodes:
+                                                              node: Twig\Node\Expression\Filter\DefaultFilter
+                                                                      attributes:
+                                                                        name: 'default'
+                                                                        type: 'filter'
+                                                                        twig_callable: Twig\TwigFilter(default)
+                                                                      nodes:
+                                                                        node: Twig\Node\Expression\Ternary\ConditionalTernary
+                                                                                nodes:
+                                                                                  test: Twig\Node\Expression\Test\DefinedTest
+                                                                                          attributes:
+                                                                                            name: \Closure
+                                                                                            type: 'test'
+                                                                                            twig_callable: Twig\TwigTest(defined)
+                                                                                          nodes:
+                                                                                            node: Twig\Node\Expression\Variable\ContextVariable
+                                                                                                    attributes:
+                                                                                                      name: 'type'
+                                                                                                      ignore_strict_check: false
+                                                                                                      always_defined: false
+                                                                                            arguments: Twig\Node\EmptyNode
+                                                                                  left: Twig\Node\Expression\FilterExpression
+                                                                                          attributes:
+                                                                                            name: 'default'
+                                                                                            type: 'filter'
+                                                                                            twig_callable: Twig\TwigFilter(default)
+                                                                                          nodes:
+                                                                                            node: Twig\Node\Expression\Variable\ContextVariable
+                                                                                                    attributes:
+                                                                                                      name: 'type'
+                                                                                                      ignore_strict_check: false
+                                                                                                      always_defined: false
+                                                                                            filter: Twig\Node\Expression\ConstantExpression
+                                                                                                      attributes:
+                                                                                                        value: 'default'
+                                                                                            arguments: Twig\Node\Nodes
+                                                                                                         nodes:
+                                                                                                           0: Twig\Node\Expression\ConstantExpression
+                                                                                                                attributes:
+                                                                                                                  value: 'button'
+                                                                                  right: Twig\Node\Expression\ConstantExpression
+                                                                                           attributes:
+                                                                                             value: 'button'
+                                                                        filter: Twig\Node\Expression\ConstantExpression
+                                                                                  attributes:
+                                                                                    value: 'default'
+                                                                        arguments: Twig\Node\Nodes
+                                                                                     nodes:
+                                                                                       0: Twig\Node\Expression\ConstantExpression
+                                                                                            attributes:
+                                                                                              value: 'button'
+                                                              filter: Twig\Node\Expression\ConstantExpression
+                                                                        attributes:
+                                                                          value: 'escape'
+                                                              arguments: Twig\Node\Nodes
+                                                                           nodes:
+                                                                             0: Twig\Node\Expression\ConstantExpression
+                                                                                  attributes:
+                                                                                    value: 'html'
+                                                                             1: Twig\Node\Expression\ConstantExpression
+                                                                                  attributes:
+                                                                                    value: NULL
+                                                                             2: Twig\Node\Expression\ConstantExpression
+                                                                                  attributes:
+                                                                                    value: true
+                                             2: Twig\Node\TextNode
+                                                  attributes:
+                                                    data: '" '
+                                             3: Twig\Node\PrintNode
+                                                  nodes:
+                                                    expr: Twig\Node\Expression\Ternary\ConditionalTernary
+                                                            nodes:
+                                                              test: Twig\Node\Expression\Test\TrueTest
+                                                                      attributes:
+                                                                        name: 'true'
+                                                                        type: 'test'
+                                                                        twig_callable: Twig\TwigTest(true)
+                                                                      nodes:
+                                                                        node: Twig\Node\Expression\Variable\ContextVariable
+                                                                                attributes:
+                                                                                  name: 'disabled'
+                                                                                  ignore_strict_check: false
+                                                                                  always_defined: false
+                                                              left: Twig\Node\Expression\ConstantExpression
+                                                                      attributes:
+                                                                        value: 'disabled'
+                                                              right: Twig\Node\Expression\ConstantExpression
+                                                                       attributes:
+                                                                         value: ''
+                                             4: Twig\Node\TextNode
+                                                  attributes:
+                                                    data: '>'
+                                             5: Twig\Node\PrintNode
+                                                  nodes:
+                                                    expr: Twig\Node\Expression\FilterExpression
+                                                            attributes:
+                                                              name: 'escape'
+                                                              type: 'filter'
+                                                              twig_callable: Twig\TwigFilter(escape)
+                                                            nodes:
+                                                              node: Twig\Node\Expression\Variable\ContextVariable
+                                                                      attributes:
+                                                                        name: 'label'
+                                                                        ignore_strict_check: false
+                                                                        always_defined: false
+                                                              filter: Twig\Node\Expression\ConstantExpression
+                                                                        attributes:
+                                                                          value: 'escape'
+                                                              arguments: Twig\Node\Nodes
+                                                                           nodes:
+                                                                             0: Twig\Node\Expression\ConstantExpression
+                                                                                  attributes:
+                                                                                    value: 'html'
+                                                                             1: Twig\Node\Expression\ConstantExpression
+                                                                                  attributes:
+                                                                                    value: NULL
+                                                                             2: Twig\Node\Expression\ConstantExpression
+                                                                                  attributes:
+                                                                                    value: true
+                                             6: Twig\Node\TextNode
+                                                  attributes:
+                                                    data: '</button>'
+                            arguments: Twig\Node\Expression\ArrayExpression
+                                         nodes:
+                                           0: Twig\Node\Expression\Variable\LocalVariable
+                                                attributes:
+                                                  name: 'label'
+                                           1: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: NULL
+                                                  is_implicit: true
+                                           2: Twig\Node\Expression\Variable\LocalVariable
+                                                attributes:
+                                                  name: 'type'
+                                           3: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: NULL
+                                                  is_implicit: true
+                                           4: Twig\Node\Expression\Variable\LocalVariable
+                                                attributes:
+                                                  name: 'disabled'
+                                           5: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: NULL
+                                                  is_implicit: true
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

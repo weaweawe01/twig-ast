@@ -1,0 +1,152 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\PrintNode
+                   nodes:
+                     expr: Twig\Node\Expression\FilterExpression
+                             attributes:
+                               name: 'escape'
+                               type: 'filter'
+                               twig_callable: Twig\TwigFilter(escape)
+                             nodes:
+                               node: Twig\Node\Expression\FilterExpression
+                                       attributes:
+                                         name: \Closure
+                                         type: 'filter'
+                                         twig_callable: Twig\TwigFilter(join)
+                                       nodes:
+                                         node: Twig\Node\Expression\FilterExpression
+                                                 attributes:
+                                                   name: 'map'
+                                                   type: 'filter'
+                                                   twig_callable: Twig\TwigFilter(map)
+                                                 nodes:
+                                                   node: Twig\Node\Expression\FilterExpression
+                                                           attributes:
+                                                             name: 'reverse'
+                                                             type: 'filter'
+                                                             twig_callable: Twig\TwigFilter(reverse)
+                                                           nodes:
+                                                             node: Twig\Node\Expression\FilterExpression
+                                                                     attributes:
+                                                                       name: \Closure
+                                                                       type: 'filter'
+                                                                       twig_callable: Twig\TwigFilter(sort)
+                                                                     nodes:
+                                                                       node: Twig\Node\Expression\FilterExpression
+                                                                               attributes:
+                                                                                 name: 'filter'
+                                                                                 type: 'filter'
+                                                                                 twig_callable: Twig\TwigFilter(filter)
+                                                                               nodes:
+                                                                                 node: Twig\Node\Expression\Variable\ContextVariable
+                                                                                         attributes:
+                                                                                           name: 'items'
+                                                                                           ignore_strict_check: false
+                                                                                           always_defined: false
+                                                                                 filter: Twig\Node\Expression\ConstantExpression
+                                                                                           attributes:
+                                                                                             value: 'filter'
+                                                                                 arguments: Twig\Node\Nodes
+                                                                                              nodes:
+                                                                                                0: Twig\Node\Expression\ArrowFunctionExpression
+                                                                                                     nodes:
+                                                                                                       expr: Twig\Node\Expression\GetAttrExpression
+                                                                                                               attributes:
+                                                                                                                 type: 'any'
+                                                                                                                 ignore_strict_check: false
+                                                                                                                 optimizable: true
+                                                                                                                 null_safe: false
+                                                                                                                 is_short_circuited: false
+                                                                                                                 var_name: NULL
+                                                                                                               nodes:
+                                                                                                                 node: Twig\Node\Expression\Variable\ContextVariable
+                                                                                                                         attributes:
+                                                                                                                           name: 'v'
+                                                                                                                           ignore_strict_check: false
+                                                                                                                           always_defined: false
+                                                                                                                 attribute: Twig\Node\Expression\ConstantExpression
+                                                                                                                              attributes:
+                                                                                                                                value: 'active'
+                                                                                                                 arguments: Twig\Node\Expression\ArrayExpression
+                                                                                                       names: Twig\Node\Expression\ListExpression
+                                                                                                                nodes:
+                                                                                                                  0: Twig\Node\Expression\Variable\AssignContextVariable
+                                                                                                                       attributes:
+                                                                                                                         name: 'v'
+                                                                                                                         ignore_strict_check: false
+                                                                                                                         always_defined: false
+                                                                       filter: Twig\Node\Expression\ConstantExpression
+                                                                                 attributes:
+                                                                                   value: \Closure
+                                                                       arguments: Twig\Node\EmptyNode
+                                                             filter: Twig\Node\Expression\ConstantExpression
+                                                                       attributes:
+                                                                         value: 'reverse'
+                                                             arguments: Twig\Node\EmptyNode
+                                                   filter: Twig\Node\Expression\ConstantExpression
+                                                             attributes:
+                                                               value: 'map'
+                                                   arguments: Twig\Node\Nodes
+                                                                nodes:
+                                                                  0: Twig\Node\Expression\ArrowFunctionExpression
+                                                                       nodes:
+                                                                         expr: Twig\Node\Expression\GetAttrExpression
+                                                                                 attributes:
+                                                                                   type: 'any'
+                                                                                   ignore_strict_check: false
+                                                                                   optimizable: true
+                                                                                   null_safe: false
+                                                                                   is_short_circuited: false
+                                                                                   var_name: NULL
+                                                                                 nodes:
+                                                                                   node: Twig\Node\Expression\Variable\ContextVariable
+                                                                                           attributes:
+                                                                                             name: 'v'
+                                                                                             ignore_strict_check: false
+                                                                                             always_defined: false
+                                                                                   attribute: Twig\Node\Expression\ConstantExpression
+                                                                                                attributes:
+                                                                                                  value: 'name'
+                                                                                   arguments: Twig\Node\Expression\ArrayExpression
+                                                                         names: Twig\Node\Expression\ListExpression
+                                                                                  nodes:
+                                                                                    0: Twig\Node\Expression\Variable\AssignContextVariable
+                                                                                         attributes:
+                                                                                           name: 'v'
+                                                                                           ignore_strict_check: false
+                                                                                           always_defined: false
+                                         filter: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: \Closure
+                                         arguments: Twig\Node\Nodes
+                                                      nodes:
+                                                        0: Twig\Node\Expression\ConstantExpression
+                                                             attributes:
+                                                               value: ', '
+                               filter: Twig\Node\Expression\ConstantExpression
+                                         attributes:
+                                           value: 'escape'
+                               arguments: Twig\Node\Nodes
+                                            nodes:
+                                              0: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: 'html'
+                                              1: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: NULL
+                                              2: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: true
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

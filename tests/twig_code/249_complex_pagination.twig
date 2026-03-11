@@ -1,0 +1,1 @@
+{% if pages > 1 %}<nav>{% if current > 1 %}<a href="?p={{ current - 1 }}">&laquo;</a>{% endif %}{% for p in 1..pages %}{% if p == current %}<span class="active">{{ p }}</span>{% else %}<a href="?p={{ p }}">{{ p }}</a>{% endif %}{% endfor %}{% if current < pages %}<a href="?p={{ current + 1 }}">&raquo;</a>{% endif %}</nav>{% endif %}

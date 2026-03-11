@@ -1,0 +1,1 @@
+{% embed "modal.html" with {size: "lg", centered: true} %}{% block header %}{{ title|upper }}{% endblock %}{% block body %}{% for field in fields %}{% include "form/" ~ field.type ~ ".html" with {field: field} %}{% endfor %}{% endblock %}{% block footer %}<button>{{ submit_label|default("Save") }}</button>{% endblock %}{% endembed %}

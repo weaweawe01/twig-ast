@@ -1,0 +1,41 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   nodes:
+                     0: Twig\Node\TextNode
+                          attributes:
+                            data: 'hello'
+                     1: Twig\Node\TextNode
+                          attributes:
+                            data: ''
+                     2: Twig\Node\TextNode
+                          attributes:
+                            data: 'hello'
+                     3: Twig\Node\TextNode
+                          attributes:
+                            data: ''
+                     4: Twig\Node\TextNode
+                          attributes:
+                            data: 'hello world'
+                     5: Twig\Node\TextNode
+                          attributes:
+                            data: ''
+                     6: Twig\Node\TextNode
+                          attributes:
+                            data: 'hello world'
+                     7: Twig\Node\TextNode
+                          attributes:
+                            data: ''
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

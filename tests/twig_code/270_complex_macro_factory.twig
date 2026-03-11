@@ -1,0 +1,1 @@
+{% macro el(tag, attrs, content) %}<{{ tag }}{% for key, val in attrs %} {{ key }}="{{ val|escape('html_attr') }}"{% endfor %}>{{ content|raw }}</{{ tag }}>{% endmacro %}{{ _self.el("a", {href: url, class: "btn btn-primary", target: "_blank"}, "Click Here") }}

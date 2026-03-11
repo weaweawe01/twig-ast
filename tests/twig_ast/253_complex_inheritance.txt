@@ -1,0 +1,82 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+      nodes:
+        0: Twig\Node\Nodes
+          nodes:
+            0: Twig\Node\EmptyNode
+              tag: extends
+    blocks: Twig\Node\Nodes
+      nodes:
+        meta: Twig\Node\BodyNode
+          nodes:
+            0: Twig\Node\BlockNode
+              attributes:
+                name: 'meta'
+              nodes:
+                body: Twig\Node\Nodes
+                  nodes:
+                    0: Twig\Node\Expression\ParentExpression
+                      attributes:
+                        output: true
+                        name: 'meta'
+                    1: Twig\Node\TextNode
+                      attributes:
+                        data: '<meta name="viewport" content="width=device-width">'
+        content: Twig\Node\BodyNode
+          nodes:
+            0: Twig\Node\BlockNode
+              attributes:
+                name: 'content'
+              nodes:
+                body: Twig\Node\Nodes
+        header: Twig\Node\BodyNode
+          nodes:
+            0: Twig\Node\BlockNode
+              attributes:
+                name: \Closure
+              nodes:
+                body: Twig\Node\Nodes
+        main: Twig\Node\BodyNode
+          nodes:
+            0: Twig\Node\BlockNode
+              attributes:
+                name: 'main'
+              nodes:
+                body: Twig\Node\Nodes
+        footer: Twig\Node\BodyNode
+          nodes:
+            0: Twig\Node\BlockNode
+              attributes:
+                name: 'footer'
+              nodes:
+                body: Twig\Node\Nodes
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes
+    parent: Twig\Node\Expression\Ternary\ConditionalTernary
+      nodes:
+        test: Twig\Node\Expression\Test\TrueTest
+          attributes:
+            name: 'true'
+            type: 'test'
+            twig_callable: Twig\TwigTest(true)
+          nodes:
+            node: Twig\Node\Expression\Variable\ContextVariable
+              attributes:
+                name: 'mobile'
+                ignore_strict_check: false
+                always_defined: false
+        left: Twig\Node\Expression\ConstantExpression
+          attributes:
+            value: 'mobile_layout.html'
+        right: Twig\Node\Expression\ConstantExpression
+          attributes:
+            value: 'desktop_layout.html'

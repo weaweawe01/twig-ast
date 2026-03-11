@@ -1,0 +1,1 @@
+{% embed "accordion.html" %}{% block items %}{% for section in sections %}{% embed "accordion_item.html" %}{% block header %}{{ section.title }}{% endblock %}{% block body %}{{ section.content|raw }}{% endblock %}{% endembed %}{% endfor %}{% endblock %}{% endembed %}

@@ -1,0 +1,1 @@
+{% macro button(label, type, disabled) %}<button type="{{ type|default('button') }}" {{ disabled ? 'disabled' : '' }}>{{ label }}</button>{% endmacro %}

@@ -1,0 +1,1 @@
+{{ text|striptags|replace({"&": "&amp;", "<": "&lt;"})|split("\n")|map(line => "<p>" ~ line ~ "</p>")|join("\n")|raw }}

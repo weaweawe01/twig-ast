@@ -1,0 +1,155 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+      nodes:
+        0: Twig\Node\Nodes
+          nodes:
+            0: Twig\Node\TextNode
+              attributes:
+                data: '<div class="item'
+            1: Twig\Node\IfNode
+              tag: if
+              nodes:
+                tests: Twig\Node\Nodes
+                  nodes:
+                    0: Twig\Node\Expression\Test\TrueTest
+                      attributes:
+                        name: 'true'
+                        type: 'test'
+                        twig_callable: Twig\TwigTest(true)
+                      nodes:
+                        node: Twig\Node\Expression\Variable\ContextVariable
+                          attributes:
+                            name: 'active'
+                            ignore_strict_check: false
+                            always_defined: false
+                    1: Twig\Node\TextNode
+                      attributes:
+                        data: 'active'
+            2: Twig\Node\IfNode
+              tag: if
+              nodes:
+                tests: Twig\Node\Nodes
+                  nodes:
+                    0: Twig\Node\Expression\Test\TrueTest
+                      attributes:
+                        name: 'true'
+                        type: 'test'
+                        twig_callable: Twig\TwigTest(true)
+                      nodes:
+                        node: Twig\Node\Expression\Variable\ContextVariable
+                          attributes:
+                            name: 'featured'
+                            ignore_strict_check: false
+                            always_defined: false
+                    1: Twig\Node\TextNode
+                      attributes:
+                        data: 'featured'
+            3: Twig\Node\IfNode
+              tag: if
+              nodes:
+                tests: Twig\Node\Nodes
+                  nodes:
+                    0: Twig\Node\Expression\Test\TrueTest
+                      attributes:
+                        name: 'true'
+                        type: 'test'
+                        twig_callable: Twig\TwigTest(true)
+                      nodes:
+                        node: Twig\Node\Expression\GetAttrExpression
+                          attributes:
+                            type: 'any'
+                            ignore_strict_check: false
+                            optimizable: true
+                            null_safe: false
+                            is_short_circuited: false
+                            var_name: NULL
+                          nodes:
+                            node: Twig\Node\Expression\Variable\ContextVariable
+                              attributes:
+                                name: 'loop'
+                                ignore_strict_check: false
+                                always_defined: false
+                            attribute: Twig\Node\Expression\ConstantExpression
+                              attributes:
+                                value: 'first'
+                            arguments: Twig\Node\Expression\ArrayExpression
+                    1: Twig\Node\TextNode
+                      attributes:
+                        data: 'first'
+            4: Twig\Node\IfNode
+              tag: if
+              nodes:
+                tests: Twig\Node\Nodes
+                  nodes:
+                    0: Twig\Node\Expression\Test\TrueTest
+                      attributes:
+                        name: 'true'
+                        type: 'test'
+                        twig_callable: Twig\TwigTest(true)
+                      nodes:
+                        node: Twig\Node\Expression\GetAttrExpression
+                          attributes:
+                            type: 'any'
+                            ignore_strict_check: false
+                            optimizable: true
+                            null_safe: false
+                            is_short_circuited: false
+                            var_name: NULL
+                          nodes:
+                            node: Twig\Node\Expression\Variable\ContextVariable
+                              attributes:
+                                name: 'loop'
+                                ignore_strict_check: false
+                                always_defined: false
+                            attribute: Twig\Node\Expression\ConstantExpression
+                              attributes:
+                                value: 'last'
+                            arguments: Twig\Node\Expression\ArrayExpression
+                    1: Twig\Node\TextNode
+                      attributes:
+                        data: 'last'
+            5: Twig\Node\TextNode
+              attributes:
+                data: '">'
+            6: Twig\Node\PrintNode
+              nodes:
+                expr: Twig\Node\Expression\FilterExpression
+                  attributes:
+                    name: 'escape'
+                    type: 'filter'
+                    twig_callable: Twig\TwigFilter(escape)
+                  nodes:
+                    node: Twig\Node\Expression\Variable\ContextVariable
+                      attributes:
+                        name: 'content'
+                        ignore_strict_check: false
+                        always_defined: false
+                    filter: Twig\Node\Expression\ConstantExpression
+                      attributes:
+                        value: 'escape'
+                    arguments: Twig\Node\Nodes
+                      nodes:
+                        0: Twig\Node\Expression\ConstantExpression
+                          attributes:
+                            value: 'html'
+                        1: Twig\Node\Expression\ConstantExpression
+                          attributes:
+                            value: NULL
+                        2: Twig\Node\Expression\ConstantExpression
+                          attributes:
+                            value: true
+            7: Twig\Node\TextNode
+              attributes:
+                data: '</div>'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

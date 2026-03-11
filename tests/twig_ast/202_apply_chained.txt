@@ -1,0 +1,54 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   tag: apply
+                   nodes:
+                     0: Twig\Node\SetNode
+                          attributes:
+                            capture: false
+                            safe: true
+                          nodes:
+                            names: Twig\Node\Expression\Variable\LocalVariable
+                                     attributes:
+                                       name: NULL
+                            values: Twig\Node\Expression\ConstantExpression
+                                      attributes:
+                                        value: 'HELLO <b>WORLD</b>'
+                     1: Twig\Node\PrintNode
+                          nodes:
+                            expr: Twig\Node\Expression\FilterExpression
+                                    attributes:
+                                      name: 'escape'
+                                      type: 'filter'
+                                      twig_callable: Twig\TwigFilter(escape)
+                                    nodes:
+                                      node: Twig\Node\Expression\FilterExpression
+                                              attributes:
+                                                name: 'lower'
+                                                type: 'filter'
+                                                twig_callable: Twig\TwigFilter(lower)
+                                              nodes:
+                                                node: Twig\Node\Expression\Variable\LocalVariable
+                                                        attributes:
+                                                          name: NULL
+                                                filter: Twig\Node\Expression\ConstantExpression
+                                                          attributes:
+                                                            value: 'lower'
+                                                arguments: Twig\Node\EmptyNode
+                                      filter: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 'escape'
+                                      arguments: Twig\Node\EmptyNode
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

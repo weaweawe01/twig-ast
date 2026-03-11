@@ -1,0 +1,1 @@
+{% for item in items %}{% set cls = "" %}{% if loop.first %}{% set cls = "first" %}{% elseif loop.last %}{% set cls = "last" %}{% endif %}<div class="{{ cls }}">{{ item }}</div>{% endfor %}

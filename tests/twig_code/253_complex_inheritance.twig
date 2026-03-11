@@ -1,0 +1,1 @@
+{% extends mobile ? "mobile_layout.html" : "desktop_layout.html" %}{% block meta %}{{ parent() }}<meta name="viewport" content="width=device-width">{% endblock %}{% block content %}{% block header %}{% endblock %}{% block main %}{% endblock %}{% block footer %}{% endblock %}{% endblock %}

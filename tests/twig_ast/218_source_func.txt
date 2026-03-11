@@ -1,0 +1,28 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\PrintNode
+                   nodes:
+                     expr: Twig\Node\Expression\FunctionExpression
+                             attributes:
+                               name: 'source'
+                               type: 'function'
+                               twig_callable: Twig\TwigFunction(source)
+                             nodes:
+                               arguments: Twig\Node\Nodes
+                                            nodes:
+                                              0: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: 'template.html'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

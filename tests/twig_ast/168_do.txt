@@ -1,0 +1,43 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\DoNode
+                   tag: do
+                   nodes:
+                     expr: Twig\Node\Expression\GetAttrExpression
+                             attributes:
+                               type: 'method'
+                               ignore_strict_check: false
+                               optimizable: true
+                               null_safe: false
+                               is_short_circuited: false
+                               var_name: NULL
+                             nodes:
+                               node: Twig\Node\Expression\Variable\ContextVariable
+                                       attributes:
+                                         name: 'items'
+                                         ignore_strict_check: false
+                                         always_defined: false
+                               attribute: Twig\Node\Expression\ConstantExpression
+                                            attributes:
+                                              value: 'append'
+                               arguments: Twig\Node\Expression\ArrayExpression
+                                            nodes:
+                                              0: Twig\Node\Expression\Variable\LocalVariable
+                                                   attributes:
+                                                     name: 0
+                                              1: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: 'new'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

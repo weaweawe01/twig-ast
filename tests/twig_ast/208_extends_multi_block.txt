@@ -1,0 +1,71 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   nodes:
+                     0: Twig\Node\EmptyNode
+                          tag: extends
+    blocks: Twig\Node\Nodes
+              nodes:
+                title: Twig\Node\BodyNode
+                         nodes:
+                           0: Twig\Node\BlockNode
+                                attributes:
+                                  name: 'title'
+                                nodes:
+                                  body: Twig\Node\TextNode
+                                          attributes:
+                                            data: 'Page'
+                stylesheets: Twig\Node\BodyNode
+                               nodes:
+                                 0: Twig\Node\BlockNode
+                                      attributes:
+                                        name: 'stylesheets'
+                                      nodes:
+                                        body: Twig\Node\Nodes
+                                                nodes:
+                                                  0: Twig\Node\Expression\ParentExpression
+                                                       attributes:
+                                                         output: true
+                                                         name: 'stylesheets'
+                                                  1: Twig\Node\TextNode
+                                                       attributes:
+                                                         data: '<link rel="stylesheet" href="page.css">'
+                content: Twig\Node\BodyNode
+                           nodes:
+                             0: Twig\Node\BlockNode
+                                  attributes:
+                                    name: 'content'
+                                  nodes:
+                                    body: Twig\Node\TextNode
+                                            attributes:
+                                              data: '<h1>Hello</h1>'
+                javascripts: Twig\Node\BodyNode
+                               nodes:
+                                 0: Twig\Node\BlockNode
+                                      attributes:
+                                        name: 'javascripts'
+                                      nodes:
+                                        body: Twig\Node\Nodes
+                                                nodes:
+                                                  0: Twig\Node\Expression\ParentExpression
+                                                       attributes:
+                                                         output: true
+                                                         name: 'javascripts'
+                                                  1: Twig\Node\TextNode
+                                                       attributes:
+                                                         data: '<script src="page.js"></script>'
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes
+    parent: Twig\Node\Expression\ConstantExpression
+              attributes:
+                value: 'base.html'

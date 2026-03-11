@@ -1,0 +1,1 @@
+{% for batch in items|batch(3) %}<div class="row">{% for item in batch %}{% include "item.html" with {item: item} %}{% endfor %}</div>{% endfor %}

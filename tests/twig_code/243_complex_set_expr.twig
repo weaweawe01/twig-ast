@@ -1,0 +1,1 @@
+{% set total = items|reduce((c, i) => c + i.price, 0) %}Total: {{ total|number_format(2) }}

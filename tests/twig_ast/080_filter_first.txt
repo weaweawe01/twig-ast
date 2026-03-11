@@ -1,0 +1,52 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\PrintNode
+                   nodes:
+                     expr: Twig\Node\Expression\FilterExpression
+                             attributes:
+                               name: 'escape'
+                               type: 'filter'
+                               twig_callable: Twig\TwigFilter(escape)
+                             nodes:
+                               node: Twig\Node\Expression\FilterExpression
+                                       attributes:
+                                         name: 'first'
+                                         type: 'filter'
+                                         twig_callable: Twig\TwigFilter(first)
+                                       nodes:
+                                         node: Twig\Node\Expression\Variable\ContextVariable
+                                                 attributes:
+                                                   name: 'items'
+                                                   ignore_strict_check: false
+                                                   always_defined: false
+                                         filter: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: 'first'
+                                         arguments: Twig\Node\EmptyNode
+                               filter: Twig\Node\Expression\ConstantExpression
+                                         attributes:
+                                           value: 'escape'
+                               arguments: Twig\Node\Nodes
+                                            nodes:
+                                              0: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: 'html'
+                                              1: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: NULL
+                                              2: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: true
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

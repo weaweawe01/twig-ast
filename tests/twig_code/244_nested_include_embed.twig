@@ -1,0 +1,1 @@
+{% embed "layout.html" %}{% block sidebar %}{% include "nav.html" with {items: menu} %}{% endblock %}{% block content %}{% for item in items %}{% include "card.html" with {item: item} %}{% endfor %}{% endblock %}{% endembed %}

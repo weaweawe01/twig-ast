@@ -1,0 +1,1 @@
+{% set sorted = data|sort((a,b) => a[sort_col] <=> b[sort_col]) %}{% if sort_dir == "desc" %}{% set sorted = sorted|reverse %}{% endif %}{% for row in sorted|slice((page-1)*per_page, per_page) %}<tr>{% for col in columns %}<td>{{ row[col.key]|default("—") }}</td>{% endfor %}</tr>{% endfor %}

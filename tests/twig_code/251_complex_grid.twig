@@ -1,0 +1,1 @@
+{% for batch in items|batch(columns|default(3)) %}<div class="row">{% for item in batch %}<div class="col-{{ (12 / (columns|default(3)))|round }}">{% include "card.html" with {item: item} %}</div>{% endfor %}</div>{% endfor %}

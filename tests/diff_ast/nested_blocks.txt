@@ -1,0 +1,39 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\BlockReferenceNode
+                   tag: block
+                   attributes:
+                     name: 'outer'
+    blocks: Twig\Node\Nodes
+              nodes:
+                outer: Twig\Node\BodyNode
+                         nodes:
+                           0: Twig\Node\BlockNode
+                                attributes:
+                                  name: 'outer'
+                                nodes:
+                                  body: Twig\Node\BlockReferenceNode
+                                          tag: block
+                                          attributes:
+                                            name: 'inner'
+                inner: Twig\Node\BodyNode
+                         nodes:
+                           0: Twig\Node\BlockNode
+                                attributes:
+                                  name: 'inner'
+                                nodes:
+                                  body: Twig\Node\TextNode
+                                          attributes:
+                                            data: 'inner content'
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

@@ -1,0 +1,1 @@
+{% for group in users|sort((a, b) => a.name <=> b.name)|batch(10) %}{% for user in group %}{{ user.name }} ({{ user.email }}){% endfor %}{% endfor %}

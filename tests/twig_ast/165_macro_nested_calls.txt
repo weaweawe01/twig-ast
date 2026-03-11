@@ -1,0 +1,175 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   nodes:
+                     0: Twig\Node\EmptyNode
+                          tag: macro
+                     1: Twig\Node\EmptyNode
+                          tag: macro
+                     2: Twig\Node\PrintNode
+                          nodes:
+                            expr: Twig\Node\Expression\MacroReferenceExpression
+                                    attributes:
+                                      name: 'macro_ul'
+                                    nodes:
+                                      template: Twig\Node\Expression\Variable\TemplateVariable
+                                                  attributes:
+                                                    name: '_self'
+                                      arguments: Twig\Node\Expression\ArrayExpression
+                                                   nodes:
+                                                     0: Twig\Node\Expression\Variable\LocalVariable
+                                                          attributes:
+                                                            name: 0
+                                                     1: Twig\Node\Expression\ArrayExpression
+                                                          nodes:
+                                                            0: Twig\Node\Expression\ConstantExpression
+                                                                 attributes:
+                                                                   value: 0
+                                                            1: Twig\Node\Expression\ConstantExpression
+                                                                 attributes:
+                                                                   value: 'a'
+                                                            2: Twig\Node\Expression\ConstantExpression
+                                                                 attributes:
+                                                                   value: 1
+                                                            3: Twig\Node\Expression\ConstantExpression
+                                                                 attributes:
+                                                                   value: 'b'
+                                                            4: Twig\Node\Expression\ConstantExpression
+                                                                 attributes:
+                                                                   value: 2
+                                                            5: Twig\Node\Expression\ConstantExpression
+                                                                 attributes:
+                                                                   value: 'c'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\Nodes
+              nodes:
+                li: Twig\Node\MacroNode
+                      attributes:
+                        name: 'li'
+                      nodes:
+                        body: Twig\Node\BodyNode
+                                nodes:
+                                  0: Twig\Node\Nodes
+                                       nodes:
+                                         0: Twig\Node\TextNode
+                                              attributes:
+                                                data: '<li>'
+                                         1: Twig\Node\PrintNode
+                                              nodes:
+                                                expr: Twig\Node\Expression\FilterExpression
+                                                        attributes:
+                                                          name: 'escape'
+                                                          type: 'filter'
+                                                          twig_callable: Twig\TwigFilter(escape)
+                                                        nodes:
+                                                          node: Twig\Node\Expression\Variable\ContextVariable
+                                                                  attributes:
+                                                                    name: 'text'
+                                                                    ignore_strict_check: false
+                                                                    always_defined: false
+                                                          filter: Twig\Node\Expression\ConstantExpression
+                                                                    attributes:
+                                                                      value: 'escape'
+                                                          arguments: Twig\Node\Nodes
+                                                                       nodes:
+                                                                         0: Twig\Node\Expression\ConstantExpression
+                                                                              attributes:
+                                                                                value: 'html'
+                                                                         1: Twig\Node\Expression\ConstantExpression
+                                                                              attributes:
+                                                                                value: NULL
+                                                                         2: Twig\Node\Expression\ConstantExpression
+                                                                              attributes:
+                                                                                value: true
+                                         2: Twig\Node\TextNode
+                                              attributes:
+                                                data: '</li>'
+                        arguments: Twig\Node\Expression\ArrayExpression
+                                     nodes:
+                                       0: Twig\Node\Expression\Variable\LocalVariable
+                                            attributes:
+                                              name: 'text'
+                                       1: Twig\Node\Expression\ConstantExpression
+                                            attributes:
+                                              value: NULL
+                                              is_implicit: true
+                ul: Twig\Node\MacroNode
+                      attributes:
+                        name: 'ul'
+                      nodes:
+                        body: Twig\Node\BodyNode
+                                nodes:
+                                  0: Twig\Node\Nodes
+                                       nodes:
+                                         0: Twig\Node\TextNode
+                                              attributes:
+                                                data: '<ul>'
+                                         1: Twig\Node\ForNode
+                                              tag: for
+                                              attributes:
+                                                with_loop: false
+                                              nodes:
+                                                key_target: Twig\Node\Expression\Variable\AssignContextVariable
+                                                              attributes:
+                                                                name: '_key'
+                                                                ignore_strict_check: false
+                                                                always_defined: true
+                                                value_target: Twig\Node\Expression\Variable\AssignContextVariable
+                                                                attributes:
+                                                                  name: 'item'
+                                                                  ignore_strict_check: false
+                                                                  always_defined: true
+                                                seq: Twig\Node\Expression\Variable\ContextVariable
+                                                       attributes:
+                                                         name: 'items'
+                                                         ignore_strict_check: false
+                                                         always_defined: false
+                                                body: Twig\Node\Nodes
+                                                        nodes:
+                                                          0: Twig\Node\PrintNode
+                                                               nodes:
+                                                                 expr: Twig\Node\Expression\MacroReferenceExpression
+                                                                         attributes:
+                                                                           name: 'macro_li'
+                                                                         nodes:
+                                                                           template: Twig\Node\Expression\Variable\TemplateVariable
+                                                                                       attributes:
+                                                                                         name: '_self'
+                                                                           arguments: Twig\Node\Expression\ArrayExpression
+                                                                                        nodes:
+                                                                                          0: Twig\Node\Expression\Variable\LocalVariable
+                                                                                               attributes:
+                                                                                                 name: 0
+                                                                                          1: Twig\Node\Expression\Variable\ContextVariable
+                                                                                               attributes:
+                                                                                                 name: 'item'
+                                                                                                 ignore_strict_check: false
+                                                                                                 always_defined: true
+                                                          1: Twig\Node\ForLoopNode
+                                                               attributes:
+                                                                 with_loop: false
+                                                                 ifexpr: false
+                                                                 else: false
+                                         2: Twig\Node\TextNode
+                                              attributes:
+                                                data: '</ul>'
+                        arguments: Twig\Node\Expression\ArrayExpression
+                                     nodes:
+                                       0: Twig\Node\Expression\Variable\LocalVariable
+                                            attributes:
+                                              name: 'items'
+                                       1: Twig\Node\Expression\ConstantExpression
+                                            attributes:
+                                              value: NULL
+                                              is_implicit: true
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

@@ -1,0 +1,44 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   tag: apply
+                   nodes:
+                     0: Twig\Node\SetNode
+                          attributes:
+                            capture: false
+                            safe: true
+                          nodes:
+                            names: Twig\Node\Expression\Variable\LocalVariable
+                                     attributes:
+                                       name: NULL
+                            values: Twig\Node\Expression\ConstantExpression
+                                      attributes:
+                                        value: '<div>  <p> text </p>  </div>'
+                     1: Twig\Node\PrintNode
+                          nodes:
+                            expr: Twig\Node\Expression\FilterExpression
+                                    attributes:
+                                      name: 'spaceless'
+                                      type: 'filter'
+                                      twig_callable: Twig\TwigFilter(spaceless)
+                                    nodes:
+                                      node: Twig\Node\Expression\Variable\LocalVariable
+                                              attributes:
+                                                name: NULL
+                                      filter: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 'spaceless'
+                                      arguments: Twig\Node\EmptyNode
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

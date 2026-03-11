@@ -1,0 +1,108 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\PrintNode
+                   nodes:
+                     expr: Twig\Node\Expression\Ternary\ConditionalTernary
+                             nodes:
+                               test: Twig\Node\Expression\Test\TrueTest
+                                       attributes:
+                                         name: 'true'
+                                         type: 'test'
+                                         twig_callable: Twig\TwigTest(true)
+                                       nodes:
+                                         node: Twig\Node\Expression\Variable\ContextVariable
+                                                 attributes:
+                                                   name: 'a'
+                                                   ignore_strict_check: false
+                                                   always_defined: false
+                               left: Twig\Node\Expression\Ternary\ConditionalTernary
+                                       attributes:
+                                         with_parentheses: true
+                                       nodes:
+                                         test: Twig\Node\Expression\Test\TrueTest
+                                                 attributes:
+                                                   name: 'true'
+                                                   type: 'test'
+                                                   twig_callable: Twig\TwigTest(true)
+                                                 nodes:
+                                                   node: Twig\Node\Expression\Variable\ContextVariable
+                                                           attributes:
+                                                             name: 'b'
+                                                             ignore_strict_check: false
+                                                             always_defined: false
+                                         left: Twig\Node\Expression\Ternary\ConditionalTernary
+                                                 attributes:
+                                                   with_parentheses: true
+                                                 nodes:
+                                                   test: Twig\Node\Expression\Test\TrueTest
+                                                           attributes:
+                                                             name: 'true'
+                                                             type: 'test'
+                                                             twig_callable: Twig\TwigTest(true)
+                                                           nodes:
+                                                             node: Twig\Node\Expression\Variable\ContextVariable
+                                                                     attributes:
+                                                                       name: 'c'
+                                                                       ignore_strict_check: false
+                                                                       always_defined: false
+                                                   left: Twig\Node\Expression\ConstantExpression
+                                                           attributes:
+                                                             value: 'abc'
+                                                   right: Twig\Node\Expression\ConstantExpression
+                                                            attributes:
+                                                              value: 'ab'
+                                         right: Twig\Node\Expression\Ternary\ConditionalTernary
+                                                  attributes:
+                                                    with_parentheses: true
+                                                  nodes:
+                                                    test: Twig\Node\Expression\Test\TrueTest
+                                                            attributes:
+                                                              name: 'true'
+                                                              type: 'test'
+                                                              twig_callable: Twig\TwigTest(true)
+                                                            nodes:
+                                                              node: Twig\Node\Expression\Variable\ContextVariable
+                                                                      attributes:
+                                                                        name: 'd'
+                                                                        ignore_strict_check: false
+                                                                        always_defined: false
+                                                    left: Twig\Node\Expression\ConstantExpression
+                                                            attributes:
+                                                              value: 'ad'
+                                                    right: Twig\Node\Expression\ConstantExpression
+                                                             attributes:
+                                                               value: 'a'
+                               right: Twig\Node\Expression\Ternary\ConditionalTernary
+                                        attributes:
+                                          with_parentheses: true
+                                        nodes:
+                                          test: Twig\Node\Expression\Test\TrueTest
+                                                  attributes:
+                                                    name: 'true'
+                                                    type: 'test'
+                                                    twig_callable: Twig\TwigTest(true)
+                                                  nodes:
+                                                    node: Twig\Node\Expression\Variable\ContextVariable
+                                                            attributes:
+                                                              name: 'e'
+                                                              ignore_strict_check: false
+                                                              always_defined: false
+                                          left: Twig\Node\Expression\ConstantExpression
+                                                  attributes:
+                                                    value: 'e'
+                                          right: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: 'none'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

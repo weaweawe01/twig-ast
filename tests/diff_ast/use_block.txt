@@ -1,0 +1,36 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   nodes:
+                     0: Twig\Node\EmptyNode
+                          tag: use
+                     1: Twig\Node\Expression\BlockReferenceExpression
+                          attributes:
+                            output: true
+                          nodes:
+                            name: Twig\Node\Expression\ConstantExpression
+                                    attributes:
+                                      value: 'button'
+                     2: Twig\Node\TextNode
+                          attributes:
+                            data: ''
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\Nodes
+              nodes:
+                0: Twig\Node\Nodes
+                     nodes:
+                       template: Twig\Node\Expression\ConstantExpression
+                                   attributes:
+                                     value: 'trait.html'
+                       targets: Twig\Node\Nodes
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

@@ -1,0 +1,68 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   nodes:
+                     0: Twig\Node\IfNode
+                          tag: if
+                          nodes:
+                            tests: Twig\Node\Nodes
+                                     nodes:
+                                       0: Twig\Node\Expression\Test\ConstantTest
+                                            attributes:
+                                              name: \Closure
+                                              type: 'test'
+                                              twig_callable: Twig\TwigTest(constant)
+                                            nodes:
+                                              node: Twig\Node\Expression\Variable\ContextVariable
+                                                      attributes:
+                                                        name: 'value'
+                                                        ignore_strict_check: false
+                                                        always_defined: false
+                                              arguments: Twig\Node\Nodes
+                                                           nodes:
+                                                             0: Twig\Node\Expression\ConstantExpression
+                                                                  attributes:
+                                                                    value: 'DATE_ATOM'
+                                       1: Twig\Node\TextNode
+                                            attributes:
+                                              data: 'is date constant'
+                     1: Twig\Node\IfNode
+                          tag: if
+                          nodes:
+                            tests: Twig\Node\Nodes
+                                     nodes:
+                                       0: Twig\Node\Expression\Test\ConstantTest
+                                            attributes:
+                                              name: \Closure
+                                              type: 'test'
+                                              twig_callable: Twig\TwigTest(constant)
+                                            nodes:
+                                              node: Twig\Node\Expression\Variable\ContextVariable
+                                                      attributes:
+                                                        name: 'value'
+                                                        ignore_strict_check: false
+                                                        always_defined: false
+                                              arguments: Twig\Node\Nodes
+                                                           nodes:
+                                                             0: Twig\Node\Expression\ConstantExpression
+                                                                  attributes:
+                                                                    value: 'App\\MyClass::CONST'
+                                                             1: Twig\Node\Expression\ConstantExpression
+                                                                  attributes:
+                                                                    value: 'App\\MyClass'
+                                       1: Twig\Node\TextNode
+                                            attributes:
+                                              data: 'is class constant'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

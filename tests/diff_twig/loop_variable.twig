@@ -1,0 +1,10 @@
+{# Loop variable #}
+{% for item in items %}
+index: {{ loop.index }}
+index0: {{ loop.index0 }}
+revindex: {{ loop.revindex }}
+revindex0: {{ loop.revindex0 }}
+first: {{ loop.first }}
+last: {{ loop.length }}
+key: {{ loop.key }}
+{% endfor %}

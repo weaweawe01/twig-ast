@@ -1,0 +1,5 @@
+{{ {
+    user: {name: user.name, email: user.email},
+    meta: {timestamp: "now"|date("U"), page: current_page},
+    flags: {admin: is_admin, verified: user.verified ?? false}
+}|json_encode }}

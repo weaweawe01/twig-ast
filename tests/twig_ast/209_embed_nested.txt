@@ -1,0 +1,100 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\Nodes
+  nodes:
+    0: Twig\Node\ModuleNode
+         attributes:
+           index: 0
+           embedded_templates: Twig\Node\Nodes
+         nodes:
+           0: Twig\Node\ModuleNode
+                attributes:
+                  index: 0
+                  embedded_templates: Twig\Node\EmptyNode
+                nodes:
+                  body: Twig\Node\BodyNode
+                          nodes:
+                            0: Twig\Node\Nodes
+                                 nodes:
+                                   0: Twig\Node\EmptyNode
+                                        tag: extends
+                  blocks: Twig\Node\Nodes
+                            nodes:
+                              body: Twig\Node\BodyNode
+                                      nodes:
+                                        0: Twig\Node\BlockNode
+                                             attributes:
+                                               name: 'body'
+                                             nodes:
+                                               body: Twig\Node\TextNode
+                                                       attributes:
+                                                         data: 'Deep'
+                  macros: Twig\Node\EmptyNode
+                  traits: Twig\Node\EmptyNode
+                  display_start: Twig\Node\Nodes
+                  display_end: Twig\Node\Nodes
+                  constructor_start: Twig\Node\Nodes
+                  constructor_end: Twig\Node\Nodes
+                  class_end: Twig\Node\Nodes
+                  parent: Twig\Node\Expression\ConstantExpression
+                            attributes:
+                              value: 'inner.html'
+         nodes:
+           body: Twig\Node\BodyNode
+                   nodes:
+                     0: Twig\Node\Nodes
+                          nodes:
+                            0: Twig\Node\EmptyNode
+                                 tag: extends
+           blocks: Twig\Node\Nodes
+                     nodes:
+                       content: Twig\Node\BodyNode
+                                  nodes:
+                                    0: Twig\Node\BlockNode
+                                         attributes:
+                                           name: 'content'
+                                         nodes:
+                                           body: Twig\Node\EmbedNode
+                                                   tag: embed
+                                                   attributes:
+                                                     only: false
+                                                     ignore_missing: false
+                                                     name: '209_embed_nested'
+                                                     index: 0
+                                                   nodes:
+                                                     expr: Twig\Node\Expression\ConstantExpression
+                                                             attributes:
+                                                               value: 'not_used'
+           macros: Twig\Node\EmptyNode
+           traits: Twig\Node\EmptyNode
+           display_start: Twig\Node\Nodes
+           display_end: Twig\Node\Nodes
+           constructor_start: Twig\Node\Nodes
+           constructor_end: Twig\Node\Nodes
+           class_end: Twig\Node\Nodes
+           parent: Twig\Node\Expression\ConstantExpression
+                     attributes:
+                       value: 'outer.html'
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\EmbedNode
+                   tag: embed
+                   attributes:
+                     only: false
+                     ignore_missing: false
+                     name: '209_embed_nested'
+                     index: 0
+                   nodes:
+                     expr: Twig\Node\Expression\ConstantExpression
+                             attributes:
+                               value: 'not_used'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

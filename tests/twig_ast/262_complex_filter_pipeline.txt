@@ -1,0 +1,130 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\PrintNode
+                   nodes:
+                     expr: Twig\Node\Expression\Filter\RawFilter
+                             attributes:
+                               name: 'raw'
+                               type: 'filter'
+                               twig_callable: Twig\TwigFilter(raw)
+                             nodes:
+                               node: Twig\Node\Expression\FilterExpression
+                                       attributes:
+                                         name: \Closure
+                                         type: 'filter'
+                                         twig_callable: Twig\TwigFilter(join)
+                                       nodes:
+                                         node: Twig\Node\Expression\FilterExpression
+                                                 attributes:
+                                                   name: 'map'
+                                                   type: 'filter'
+                                                   twig_callable: Twig\TwigFilter(map)
+                                                 nodes:
+                                                   node: Twig\Node\Expression\FilterExpression
+                                                           attributes:
+                                                             name: 'split'
+                                                             type: 'filter'
+                                                             twig_callable: Twig\TwigFilter(split)
+                                                           nodes:
+                                                             node: Twig\Node\Expression\FilterExpression
+                                                                     attributes:
+                                                                       name: 'replace'
+                                                                       type: 'filter'
+                                                                       twig_callable: Twig\TwigFilter(replace)
+                                                                     nodes:
+                                                                       node: Twig\Node\Expression\FilterExpression
+                                                                               attributes:
+                                                                                 name: 'striptags'
+                                                                                 type: 'filter'
+                                                                                 twig_callable: Twig\TwigFilter(striptags)
+                                                                               nodes:
+                                                                                 node: Twig\Node\Expression\Variable\ContextVariable
+                                                                                         attributes:
+                                                                                           name: 'text'
+                                                                                           ignore_strict_check: false
+                                                                                           always_defined: false
+                                                                                 filter: Twig\Node\Expression\ConstantExpression
+                                                                                           attributes:
+                                                                                             value: 'striptags'
+                                                                                 arguments: Twig\Node\EmptyNode
+                                                                       filter: Twig\Node\Expression\ConstantExpression
+                                                                                 attributes:
+                                                                                   value: 'replace'
+                                                                       arguments: Twig\Node\Nodes
+                                                                                    nodes:
+                                                                                      0: Twig\Node\Expression\ArrayExpression
+                                                                                           nodes:
+                                                                                             0: Twig\Node\Expression\ConstantExpression
+                                                                                                  attributes:
+                                                                                                    value: '&'
+                                                                                             1: Twig\Node\Expression\ConstantExpression
+                                                                                                  attributes:
+                                                                                                    value: '&amp;'
+                                                                                             2: Twig\Node\Expression\ConstantExpression
+                                                                                                  attributes:
+                                                                                                    value: '<'
+                                                                                             3: Twig\Node\Expression\ConstantExpression
+                                                                                                  attributes:
+                                                                                                    value: '&lt;'
+                                                             filter: Twig\Node\Expression\ConstantExpression
+                                                                       attributes:
+                                                                         value: 'split'
+                                                             arguments: Twig\Node\Nodes
+                                                                          nodes:
+                                                                            0: Twig\Node\Expression\ConstantExpression
+                                                                                 attributes:
+                                                                                   value: ''
+                                                   filter: Twig\Node\Expression\ConstantExpression
+                                                             attributes:
+                                                               value: 'map'
+                                                   arguments: Twig\Node\Nodes
+                                                                nodes:
+                                                                  0: Twig\Node\Expression\ArrowFunctionExpression
+                                                                       nodes:
+                                                                         expr: Twig\Node\Expression\Binary\ConcatBinary
+                                                                                 nodes:
+                                                                                   left: Twig\Node\Expression\Binary\ConcatBinary
+                                                                                           nodes:
+                                                                                             left: Twig\Node\Expression\ConstantExpression
+                                                                                                     attributes:
+                                                                                                       value: '<p>'
+                                                                                             right: Twig\Node\Expression\Variable\ContextVariable
+                                                                                                      attributes:
+                                                                                                        name: 'line'
+                                                                                                        ignore_strict_check: false
+                                                                                                        always_defined: false
+                                                                                   right: Twig\Node\Expression\ConstantExpression
+                                                                                            attributes:
+                                                                                              value: '</p>'
+                                                                         names: Twig\Node\Expression\ListExpression
+                                                                                  nodes:
+                                                                                    0: Twig\Node\Expression\Variable\AssignContextVariable
+                                                                                         attributes:
+                                                                                           name: 'line'
+                                                                                           ignore_strict_check: false
+                                                                                           always_defined: false
+                                         filter: Twig\Node\Expression\ConstantExpression
+                                                   attributes:
+                                                     value: \Closure
+                                         arguments: Twig\Node\Nodes
+                                                      nodes:
+                                                        0: Twig\Node\Expression\ConstantExpression
+                                                             attributes:
+                                                               value: ''
+                               filter: Twig\Node\Expression\ConstantExpression
+                                         attributes:
+                                           value: 'raw'
+                               arguments: Twig\Node\EmptyNode
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

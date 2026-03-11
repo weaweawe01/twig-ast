@@ -1,0 +1,49 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\IfNode
+                   tag: if
+                   nodes:
+                     tests: Twig\Node\Nodes
+                              nodes:
+                                0: Twig\Node\Expression\Binary\GreaterBinary
+                                     nodes:
+                                       left: Twig\Node\Expression\Variable\ContextVariable
+                                               attributes:
+                                                 name: 'age'
+                                                 ignore_strict_check: false
+                                                 always_defined: false
+                                       right: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 18
+                                1: Twig\Node\TextNode
+                                     attributes:
+                                       data: 'Adult'
+                                2: Twig\Node\Expression\Binary\GreaterBinary
+                                     nodes:
+                                       left: Twig\Node\Expression\Variable\ContextVariable
+                                               attributes:
+                                                 name: 'age'
+                                                 ignore_strict_check: false
+                                                 always_defined: false
+                                       right: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 12
+                                3: Twig\Node\TextNode
+                                     attributes:
+                                       data: 'Teen'
+                     else: Twig\Node\TextNode
+                             attributes:
+                               data: 'Child'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

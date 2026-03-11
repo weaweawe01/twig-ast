@@ -1,0 +1,1 @@
+{% macro render_nav(items, level) %}<ul class="level-{{ level }}">{% for item in items %}<li><a href="{{ item.url }}">{{ item.label }}</a>{% if item.children is defined and item.children is not empty %}{{ _self.render_nav(item.children, level + 1) }}{% endif %}</li>{% endfor %}</ul>{% endmacro %}{{ _self.render_nav(navigation, 0) }}

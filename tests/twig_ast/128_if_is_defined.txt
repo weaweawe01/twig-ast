@@ -1,0 +1,34 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\IfNode
+                   tag: if
+                   nodes:
+                     tests: Twig\Node\Nodes
+                              nodes:
+                                0: Twig\Node\Expression\Test\DefinedTest
+                                     attributes:
+                                       name: \Closure
+                                       type: 'test'
+                                       twig_callable: Twig\TwigTest(defined)
+                                     nodes:
+                                       node: Twig\Node\Expression\Variable\ContextVariable
+                                               attributes:
+                                                 name: 'user'
+                                                 ignore_strict_check: false
+                                                 always_defined: false
+                                1: Twig\Node\TextNode
+                                     attributes:
+                                       data: 'exists'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

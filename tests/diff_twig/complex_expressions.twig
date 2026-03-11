@@ -1,0 +1,8 @@
+{# Complex expressions #}
+{{ (a + b) * c }}
+{{ a + b * c }}
+{{ (a > b) and (c < d) }}
+{{ (a ?? b) ~ "suffix" }}
+{{ user.name|upper|trim }}
+{{ (items|filter(v => v > 0)|length) }}
+{{ [1,2,3]|map(v => v * 2)|join }}

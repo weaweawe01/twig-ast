@@ -1,0 +1,1 @@
+<ol class="breadcrumb">{% for crumb in breadcrumbs %}{% if loop.last %}<li class="active">{{ crumb.label }}</li>{% else %}<li><a href="{{ crumb.url }}">{{ crumb.label }}</a></li>{% endif %}{% endfor %}</ol>

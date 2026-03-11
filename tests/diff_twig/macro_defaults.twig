@@ -1,0 +1,4 @@
+{# Macro with default arguments #}
+{% macro input(name, type = 'text') %}
+<input type="{{ type }}" name="{{ name }}">
+{% endmacro %}

@@ -1,0 +1,44 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   nodes:
+                     0: Twig\Node\IncludeNode
+                          tag: include
+                          attributes:
+                            only: false
+                            ignore_missing: false
+                          nodes:
+                            expr: Twig\Node\Expression\ConstantExpression
+                                    attributes:
+                                      value: 'layout/header.html'
+                     1: Twig\Node\IncludeNode
+                          tag: include
+                          attributes:
+                            only: false
+                            ignore_missing: false
+                          nodes:
+                            expr: Twig\Node\Expression\ConstantExpression
+                                    attributes:
+                                      value: 'layout/body.html'
+                     2: Twig\Node\IncludeNode
+                          tag: include
+                          attributes:
+                            only: false
+                            ignore_missing: false
+                          nodes:
+                            expr: Twig\Node\Expression\ConstantExpression
+                                    attributes:
+                                      value: 'layout/footer.html'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

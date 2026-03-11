@@ -1,0 +1,532 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+      nodes:
+        0: Twig\Node\Nodes
+          nodes:
+            0: Twig\Node\EmptyNode
+              tag: macro
+            1: Twig\Node\PrintNode
+              nodes:
+                expr: Twig\Node\Expression\MacroReferenceExpression
+                  attributes:
+                    name: 'macro_menu'
+                  nodes:
+                    template: Twig\Node\Expression\Variable\TemplateVariable
+                      attributes:
+                        name: '_self'
+                    arguments: Twig\Node\Expression\ArrayExpression
+                      nodes:
+                        0: Twig\Node\Expression\Variable\LocalVariable
+                          attributes:
+                            name: 0
+                        1: Twig\Node\Expression\Variable\ContextVariable
+                          attributes:
+                            name: 'nav'
+                            ignore_strict_check: false
+                            always_defined: false
+                        2: Twig\Node\Expression\Variable\LocalVariable
+                          attributes:
+                            name: 1
+                        3: Twig\Node\Expression\ConstantExpression
+                          attributes:
+                            value: 0
+                        4: Twig\Node\Expression\Variable\LocalVariable
+                          attributes:
+                            name: 2
+                        5: Twig\Node\Expression\ConstantExpression
+                          attributes:
+                            value: 3
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\Nodes
+      nodes:
+        menu: Twig\Node\MacroNode
+          attributes:
+            name: 'menu'
+          nodes:
+            body: Twig\Node\BodyNode
+              nodes:
+                0: Twig\Node\IfNode
+                  tag: if
+                  nodes:
+                    tests: Twig\Node\Nodes
+                      nodes:
+                        0: Twig\Node\Expression\Binary\LessEqualBinary
+                          nodes:
+                            left: Twig\Node\Expression\Variable\ContextVariable
+                              attributes:
+                                name: 'depth'
+                                ignore_strict_check: false
+                                always_defined: false
+                            right: Twig\Node\Expression\Variable\ContextVariable
+                              attributes:
+                                name: 'max_depth'
+                                ignore_strict_check: false
+                                always_defined: false
+                        1: Twig\Node\Nodes
+                          nodes:
+                            0: Twig\Node\TextNode
+                              attributes:
+                                data: '<ul class="menu-level-'
+                            1: Twig\Node\PrintNode
+                              nodes:
+                                expr: Twig\Node\Expression\FilterExpression
+                                  attributes:
+                                    name: 'escape'
+                                    type: 'filter'
+                                    twig_callable: Twig\TwigFilter(escape)
+                                  nodes:
+                                    node: Twig\Node\Expression\Variable\ContextVariable
+                                      attributes:
+                                        name: 'depth'
+                                        ignore_strict_check: false
+                                        always_defined: false
+                                    filter: Twig\Node\Expression\ConstantExpression
+                                      attributes:
+                                        value: 'escape'
+                                    arguments: Twig\Node\Nodes
+                                      nodes:
+                                        0: Twig\Node\Expression\ConstantExpression
+                                          attributes:
+                                            value: 'html'
+                                        1: Twig\Node\Expression\ConstantExpression
+                                          attributes:
+                                            value: NULL
+                                        2: Twig\Node\Expression\ConstantExpression
+                                          attributes:
+                                            value: true
+                            2: Twig\Node\TextNode
+                              attributes:
+                                data: '">'
+                            3: Twig\Node\ForNode
+                              tag: for
+                              attributes:
+                                with_loop: false
+                              nodes:
+                                key_target: Twig\Node\Expression\Variable\AssignContextVariable
+                                  attributes:
+                                    name: '_key'
+                                    ignore_strict_check: false
+                                    always_defined: true
+                                value_target: Twig\Node\Expression\Variable\AssignContextVariable
+                                  attributes:
+                                    name: 'item'
+                                    ignore_strict_check: false
+                                    always_defined: true
+                                seq: Twig\Node\Expression\Variable\ContextVariable
+                                  attributes:
+                                    name: 'items'
+                                    ignore_strict_check: false
+                                    always_defined: false
+                                body: Twig\Node\Nodes
+                                  nodes:
+                                    0: Twig\Node\Nodes
+                                      nodes:
+                                        0: Twig\Node\SetNode
+                                          tag: set
+                                          attributes:
+                                            capture: false
+                                            safe: false
+                                          nodes:
+                                            names: Twig\Node\Nodes
+                                              nodes:
+                                                0: Twig\Node\Expression\Variable\AssignContextVariable
+                                                  attributes:
+                                                    name: 'has_children'
+                                                    ignore_strict_check: false
+                                                    always_defined: false
+                                            values: Twig\Node\Nodes
+                                              nodes:
+                                                0: Twig\Node\Expression\Binary\AndBinary
+                                                  nodes:
+                                                    left: Twig\Node\Expression\Test\DefinedTest
+                                                      attributes:
+                                                        name: \Closure
+                                                        type: 'test'
+                                                        twig_callable: Twig\TwigTest(defined)
+                                                      nodes:
+                                                        node: Twig\Node\Expression\GetAttrExpression
+                                                          attributes:
+                                                            type: 'any'
+                                                            ignore_strict_check: false
+                                                            optimizable: true
+                                                            null_safe: false
+                                                            is_short_circuited: false
+                                                            var_name: NULL
+                                                          nodes:
+                                                            node: Twig\Node\Expression\Variable\ContextVariable
+                                                              attributes:
+                                                                name: 'item'
+                                                                ignore_strict_check: false
+                                                                always_defined: true
+                                                            attribute: Twig\Node\Expression\ConstantExpression
+                                                              attributes:
+                                                                value: 'children'
+                                                            arguments: Twig\Node\Expression\ArrayExpression
+                                                    right: Twig\Node\Expression\Binary\GreaterBinary
+                                                      nodes:
+                                                        left: Twig\Node\Expression\FilterExpression
+                                                          attributes:
+                                                            name: 'length'
+                                                            type: 'filter'
+                                                            twig_callable: Twig\TwigFilter(length)
+                                                          nodes:
+                                                            node: Twig\Node\Expression\GetAttrExpression
+                                                              attributes:
+                                                                type: 'any'
+                                                                ignore_strict_check: false
+                                                                optimizable: true
+                                                                null_safe: false
+                                                                is_short_circuited: false
+                                                                var_name: NULL
+                                                              nodes:
+                                                                node: Twig\Node\Expression\Variable\ContextVariable
+                                                                  attributes:
+                                                                    name: 'item'
+                                                                    ignore_strict_check: false
+                                                                    always_defined: true
+                                                                attribute: Twig\Node\Expression\ConstantExpression
+                                                                  attributes:
+                                                                    value: 'children'
+                                                                arguments: Twig\Node\Expression\ArrayExpression
+                                                            filter: Twig\Node\Expression\ConstantExpression
+                                                              attributes:
+                                                                value: 'length'
+                                                            arguments: Twig\Node\EmptyNode
+                                                        right: Twig\Node\Expression\ConstantExpression
+                                                          attributes:
+                                                            value: 0
+                                        1: Twig\Node\TextNode
+                                          attributes:
+                                            data: '<li class="'
+                                        2: Twig\Node\IfNode
+                                          tag: if
+                                          nodes:
+                                            tests: Twig\Node\Nodes
+                                              nodes:
+                                                0: Twig\Node\Expression\Test\TrueTest
+                                                  attributes:
+                                                    name: 'true'
+                                                    type: 'test'
+                                                    twig_callable: Twig\TwigTest(true)
+                                                  nodes:
+                                                    node: Twig\Node\Expression\Variable\ContextVariable
+                                                      attributes:
+                                                        name: 'has_children'
+                                                        ignore_strict_check: false
+                                                        always_defined: false
+                                                1: Twig\Node\TextNode
+                                                  attributes:
+                                                    data: 'has-submenu'
+                                        3: Twig\Node\IfNode
+                                          tag: if
+                                          nodes:
+                                            tests: Twig\Node\Nodes
+                                              nodes:
+                                                0: Twig\Node\Expression\Test\TrueTest
+                                                  attributes:
+                                                    name: 'true'
+                                                    type: 'test'
+                                                    twig_callable: Twig\TwigTest(true)
+                                                  nodes:
+                                                    node: Twig\Node\Expression\GetAttrExpression
+                                                      attributes:
+                                                        type: 'any'
+                                                        ignore_strict_check: false
+                                                        optimizable: true
+                                                        null_safe: false
+                                                        is_short_circuited: false
+                                                        var_name: NULL
+                                                      nodes:
+                                                        node: Twig\Node\Expression\Variable\ContextVariable
+                                                          attributes:
+                                                            name: 'item'
+                                                            ignore_strict_check: false
+                                                            always_defined: true
+                                                        attribute: Twig\Node\Expression\ConstantExpression
+                                                          attributes:
+                                                            value: 'active'
+                                                        arguments: Twig\Node\Expression\ArrayExpression
+                                                1: Twig\Node\TextNode
+                                                  attributes:
+                                                    data: 'active'
+                                        4: Twig\Node\TextNode
+                                          attributes:
+                                            data: '"><a href="'
+                                        5: Twig\Node\PrintNode
+                                          nodes:
+                                            expr: Twig\Node\Expression\FilterExpression
+                                              attributes:
+                                                name: 'escape'
+                                                type: 'filter'
+                                                twig_callable: Twig\TwigFilter(escape)
+                                              nodes:
+                                                node: Twig\Node\Expression\GetAttrExpression
+                                                  attributes:
+                                                    type: 'any'
+                                                    ignore_strict_check: false
+                                                    optimizable: true
+                                                    null_safe: false
+                                                    is_short_circuited: false
+                                                    var_name: NULL
+                                                  nodes:
+                                                    node: Twig\Node\Expression\Variable\ContextVariable
+                                                      attributes:
+                                                        name: 'item'
+                                                        ignore_strict_check: false
+                                                        always_defined: true
+                                                    attribute: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: 'url'
+                                                    arguments: Twig\Node\Expression\ArrayExpression
+                                                filter: Twig\Node\Expression\ConstantExpression
+                                                  attributes:
+                                                    value: 'escape'
+                                                arguments: Twig\Node\Nodes
+                                                  nodes:
+                                                    0: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: 'html'
+                                                    1: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: NULL
+                                                    2: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: true
+                                        6: Twig\Node\TextNode
+                                          attributes:
+                                            data: '">'
+                                        7: Twig\Node\PrintNode
+                                          nodes:
+                                            expr: Twig\Node\Expression\Ternary\ConditionalTernary
+                                              nodes:
+                                                test: Twig\Node\Expression\Test\TrueTest
+                                                  attributes:
+                                                    name: 'true'
+                                                    type: 'test'
+                                                    twig_callable: Twig\TwigTest(true)
+                                                  nodes:
+                                                    node: Twig\Node\Expression\GetAttrExpression
+                                                      attributes:
+                                                        type: 'any'
+                                                        ignore_strict_check: false
+                                                        optimizable: true
+                                                        null_safe: false
+                                                        is_short_circuited: false
+                                                        var_name: NULL
+                                                      nodes:
+                                                        node: Twig\Node\Expression\Variable\ContextVariable
+                                                          attributes:
+                                                            name: 'item'
+                                                            ignore_strict_check: false
+                                                            always_defined: true
+                                                        attribute: Twig\Node\Expression\ConstantExpression
+                                                          attributes:
+                                                            value: 'icon'
+                                                        arguments: Twig\Node\Expression\ArrayExpression
+                                                left: Twig\Node\Expression\FilterExpression
+                                                  attributes:
+                                                    name: 'escape'
+                                                    type: 'filter'
+                                                    twig_callable: Twig\TwigFilter(escape)
+                                                  nodes:
+                                                    node: Twig\Node\Expression\Binary\ConcatBinary
+                                                      nodes:
+                                                        left: Twig\Node\Expression\Binary\ConcatBinary
+                                                          nodes:
+                                                            left: Twig\Node\Expression\ConstantExpression
+                                                              attributes:
+                                                                value: '<i class="icon-'
+                                                            right: Twig\Node\Expression\GetAttrExpression
+                                                              attributes:
+                                                                type: 'any'
+                                                                ignore_strict_check: false
+                                                                optimizable: true
+                                                                null_safe: false
+                                                                is_short_circuited: false
+                                                                var_name: NULL
+                                                              nodes:
+                                                                node: Twig\Node\Expression\Variable\ContextVariable
+                                                                  attributes:
+                                                                    name: 'item'
+                                                                    ignore_strict_check: false
+                                                                    always_defined: true
+                                                                attribute: Twig\Node\Expression\ConstantExpression
+                                                                  attributes:
+                                                                    value: 'icon'
+                                                                arguments: Twig\Node\Expression\ArrayExpression
+                                                        right: Twig\Node\Expression\ConstantExpression
+                                                          attributes:
+                                                            value: '"></i>'
+                                                    filter: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: 'escape'
+                                                    arguments: Twig\Node\Nodes
+                                                      nodes:
+                                                        0: Twig\Node\Expression\ConstantExpression
+                                                          attributes:
+                                                            value: 'html'
+                                                        1: Twig\Node\Expression\ConstantExpression
+                                                          attributes:
+                                                            value: NULL
+                                                        2: Twig\Node\Expression\ConstantExpression
+                                                          attributes:
+                                                            value: true
+                                                right: Twig\Node\Expression\ConstantExpression
+                                                  attributes:
+                                                    value: ''
+                                        8: Twig\Node\PrintNode
+                                          nodes:
+                                            expr: Twig\Node\Expression\FilterExpression
+                                              attributes:
+                                                name: 'escape'
+                                                type: 'filter'
+                                                twig_callable: Twig\TwigFilter(escape)
+                                              nodes:
+                                                node: Twig\Node\Expression\GetAttrExpression
+                                                  attributes:
+                                                    type: 'any'
+                                                    ignore_strict_check: false
+                                                    optimizable: true
+                                                    null_safe: false
+                                                    is_short_circuited: false
+                                                    var_name: NULL
+                                                  nodes:
+                                                    node: Twig\Node\Expression\Variable\ContextVariable
+                                                      attributes:
+                                                        name: 'item'
+                                                        ignore_strict_check: false
+                                                        always_defined: true
+                                                    attribute: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: 'label'
+                                                    arguments: Twig\Node\Expression\ArrayExpression
+                                                filter: Twig\Node\Expression\ConstantExpression
+                                                  attributes:
+                                                    value: 'escape'
+                                                arguments: Twig\Node\Nodes
+                                                  nodes:
+                                                    0: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: 'html'
+                                                    1: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: NULL
+                                                    2: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: true
+                                        9: Twig\Node\TextNode
+                                          attributes:
+                                            data: '</a>'
+                                        10: Twig\Node\IfNode
+                                          tag: if
+                                          nodes:
+                                            tests: Twig\Node\Nodes
+                                              nodes:
+                                                0: Twig\Node\Expression\Test\TrueTest
+                                                  attributes:
+                                                    name: 'true'
+                                                    type: 'test'
+                                                    twig_callable: Twig\TwigTest(true)
+                                                  nodes:
+                                                    node: Twig\Node\Expression\Variable\ContextVariable
+                                                      attributes:
+                                                        name: 'has_children'
+                                                        ignore_strict_check: false
+                                                        always_defined: false
+                                                1: Twig\Node\PrintNode
+                                                  nodes:
+                                                    expr: Twig\Node\Expression\MacroReferenceExpression
+                                                      attributes:
+                                                        name: 'macro_menu'
+                                                      nodes:
+                                                        template: Twig\Node\Expression\Variable\TemplateVariable
+                                                          attributes:
+                                                            name: '_self'
+                                                        arguments: Twig\Node\Expression\ArrayExpression
+                                                          nodes:
+                                                            0: Twig\Node\Expression\Variable\LocalVariable
+                                                              attributes:
+                                                                name: 0
+                                                            1: Twig\Node\Expression\GetAttrExpression
+                                                              attributes:
+                                                                type: 'any'
+                                                                ignore_strict_check: false
+                                                                optimizable: true
+                                                                null_safe: false
+                                                                is_short_circuited: false
+                                                                var_name: NULL
+                                                              nodes:
+                                                                node: Twig\Node\Expression\Variable\ContextVariable
+                                                                  attributes:
+                                                                    name: 'item'
+                                                                    ignore_strict_check: false
+                                                                    always_defined: true
+                                                                attribute: Twig\Node\Expression\ConstantExpression
+                                                                  attributes:
+                                                                    value: 'children'
+                                                                arguments: Twig\Node\Expression\ArrayExpression
+                                                            2: Twig\Node\Expression\Variable\LocalVariable
+                                                              attributes:
+                                                                name: 1
+                                                            3: Twig\Node\Expression\Binary\AddBinary
+                                                              nodes:
+                                                                left: Twig\Node\Expression\Variable\ContextVariable
+                                                                  attributes:
+                                                                    name: 'depth'
+                                                                    ignore_strict_check: false
+                                                                    always_defined: false
+                                                                right: Twig\Node\Expression\ConstantExpression
+                                                                  attributes:
+                                                                    value: 1
+                                                            4: Twig\Node\Expression\Variable\LocalVariable
+                                                              attributes:
+                                                                name: 2
+                                                            5: Twig\Node\Expression\Variable\ContextVariable
+                                                              attributes:
+                                                                name: 'max_depth'
+                                                                ignore_strict_check: false
+                                                                always_defined: false
+                                        11: Twig\Node\TextNode
+                                          attributes:
+                                            data: '</li>'
+                                    1: Twig\Node\ForLoopNode
+                                      attributes:
+                                        with_loop: false
+                                        ifexpr: false
+                                        else: false
+                            4: Twig\Node\TextNode
+                              attributes:
+                                data: '</ul>'
+            arguments: Twig\Node\Expression\ArrayExpression
+              nodes:
+                0: Twig\Node\Expression\Variable\LocalVariable
+                  attributes:
+                    name: 'items'
+                1: Twig\Node\Expression\ConstantExpression
+                  attributes:
+                    value: NULL
+                    is_implicit: true
+                2: Twig\Node\Expression\Variable\LocalVariable
+                  attributes:
+                    name: 'depth'
+                3: Twig\Node\Expression\ConstantExpression
+                  attributes:
+                    value: NULL
+                    is_implicit: true
+                4: Twig\Node\Expression\Variable\LocalVariable
+                  attributes:
+                    name: 'max_depth'
+                5: Twig\Node\Expression\ConstantExpression
+                  attributes:
+                    value: NULL
+                    is_implicit: true
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

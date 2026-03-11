@@ -1,0 +1,1 @@
+{% for a in items %}{% if a.show %}{% for b in a.children %}{% if b.active %}{% for c in b.items %}{% if c.visible %}<span class="{{ c.type }}">{{ c.label|upper }}</span>{% endif %}{% endfor %}{% endif %}{% endfor %}{% endif %}{% endfor %}

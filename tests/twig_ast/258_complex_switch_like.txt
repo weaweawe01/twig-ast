@@ -1,0 +1,143 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\IfNode
+                   tag: if
+                   nodes:
+                     tests: Twig\Node\Nodes
+                              nodes:
+                                0: Twig\Node\Expression\Binary\EqualBinary
+                                     nodes:
+                                       left: Twig\Node\Expression\Variable\ContextVariable
+                                               attributes:
+                                                 name: 'type'
+                                                 ignore_strict_check: false
+                                                 always_defined: false
+                                       right: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 'text'
+                                1: Twig\Node\IncludeNode
+                                     tag: include
+                                     attributes:
+                                       only: false
+                                       ignore_missing: false
+                                     nodes:
+                                       expr: Twig\Node\Expression\ConstantExpression
+                                               attributes:
+                                                 value: 'fields/text.html'
+                                2: Twig\Node\Expression\Binary\EqualBinary
+                                     nodes:
+                                       left: Twig\Node\Expression\Variable\ContextVariable
+                                               attributes:
+                                                 name: 'type'
+                                                 ignore_strict_check: false
+                                                 always_defined: false
+                                       right: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 'textarea'
+                                3: Twig\Node\IncludeNode
+                                     tag: include
+                                     attributes:
+                                       only: false
+                                       ignore_missing: false
+                                     nodes:
+                                       expr: Twig\Node\Expression\ConstantExpression
+                                               attributes:
+                                                 value: 'fields/textarea.html'
+                                4: Twig\Node\Expression\Binary\EqualBinary
+                                     nodes:
+                                       left: Twig\Node\Expression\Variable\ContextVariable
+                                               attributes:
+                                                 name: 'type'
+                                                 ignore_strict_check: false
+                                                 always_defined: false
+                                       right: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 'select'
+                                5: Twig\Node\IncludeNode
+                                     tag: include
+                                     attributes:
+                                       only: false
+                                       ignore_missing: false
+                                     nodes:
+                                       expr: Twig\Node\Expression\ConstantExpression
+                                               attributes:
+                                                 value: 'fields/select.html'
+                                6: Twig\Node\Expression\Binary\EqualBinary
+                                     nodes:
+                                       left: Twig\Node\Expression\Variable\ContextVariable
+                                               attributes:
+                                                 name: 'type'
+                                                 ignore_strict_check: false
+                                                 always_defined: false
+                                       right: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 'checkbox'
+                                7: Twig\Node\IncludeNode
+                                     tag: include
+                                     attributes:
+                                       only: false
+                                       ignore_missing: false
+                                     nodes:
+                                       expr: Twig\Node\Expression\ConstantExpression
+                                               attributes:
+                                                 value: 'fields/checkbox.html'
+                                8: Twig\Node\Expression\Binary\EqualBinary
+                                     nodes:
+                                       left: Twig\Node\Expression\Variable\ContextVariable
+                                               attributes:
+                                                 name: 'type'
+                                                 ignore_strict_check: false
+                                                 always_defined: false
+                                       right: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 'radio'
+                                9: Twig\Node\IncludeNode
+                                     tag: include
+                                     attributes:
+                                       only: false
+                                       ignore_missing: false
+                                     nodes:
+                                       expr: Twig\Node\Expression\ConstantExpression
+                                               attributes:
+                                                 value: 'fields/radio.html'
+                                10: Twig\Node\Expression\Binary\EqualBinary
+                                      nodes:
+                                        left: Twig\Node\Expression\Variable\ContextVariable
+                                                attributes:
+                                                  name: 'type'
+                                                  ignore_strict_check: false
+                                                  always_defined: false
+                                        right: Twig\Node\Expression\ConstantExpression
+                                                 attributes:
+                                                   value: \Closure
+                                11: Twig\Node\IncludeNode
+                                      tag: include
+                                      attributes:
+                                        only: false
+                                        ignore_missing: false
+                                      nodes:
+                                        expr: Twig\Node\Expression\ConstantExpression
+                                                attributes:
+                                                  value: 'fields/file.html'
+                     else: Twig\Node\IncludeNode
+                             tag: include
+                             attributes:
+                               only: false
+                               ignore_missing: false
+                             nodes:
+                               expr: Twig\Node\Expression\ConstantExpression
+                                       attributes:
+                                         value: 'fields/custom.html'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

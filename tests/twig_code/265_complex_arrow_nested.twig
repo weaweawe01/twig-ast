@@ -1,0 +1,1 @@
+{{ items|filter(item => item.tags|filter(tag => tag.name == selected_tag)|length > 0)|map(item => item.name)|join(", ") }}

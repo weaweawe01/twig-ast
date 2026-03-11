@@ -1,0 +1,1 @@
+{{ items|map(v => {id: v.id, label: v.name ~ " (" ~ v.count ~ ")"})|json_encode }}

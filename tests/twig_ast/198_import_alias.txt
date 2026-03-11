@@ -1,0 +1,47 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   nodes:
+                     0: Twig\Node\ImportNode
+                          tag: from
+                          nodes:
+                            expr: Twig\Node\Expression\ConstantExpression
+                                    attributes:
+                                      value: 'forms.html'
+                            var: Twig\Node\Expression\Variable\AssignTemplateVariable
+                                   attributes:
+                                     global: true
+                                   nodes:
+                                     var: Twig\Node\Expression\Variable\TemplateVariable
+                                            attributes:
+                                              name: NULL
+                     1: Twig\Node\PrintNode
+                          nodes:
+                            expr: Twig\Node\Expression\MacroReferenceExpression
+                                    attributes:
+                                      name: 'macro_input'
+                                    nodes:
+                                      template: Twig\Node\Expression\Variable\TemplateVariable
+                                                  attributes:
+                                                    name: NULL
+                                      arguments: Twig\Node\Expression\ArrayExpression
+                                                   nodes:
+                                                     0: Twig\Node\Expression\Variable\LocalVariable
+                                                          attributes:
+                                                            name: 0
+                                                     1: Twig\Node\Expression\ConstantExpression
+                                                          attributes:
+                                                            value: 'name'
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

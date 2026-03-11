@@ -1,0 +1,8 @@
+{% if
+    user is defined
+    and user.active
+    and user.role in ["admin", "editor"]
+    and user.permissions|filter(p => p.resource == resource)|length > 0
+%}
+    Authorized
+{% endif %}

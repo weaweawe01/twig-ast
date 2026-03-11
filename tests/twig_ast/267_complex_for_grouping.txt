@@ -1,0 +1,343 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+      nodes:
+        0: Twig\Node\Nodes
+          nodes:
+            0: Twig\Node\SetNode
+              tag: set
+              attributes:
+                capture: false
+                safe: false
+              nodes:
+                names: Twig\Node\Nodes
+                  nodes:
+                    0: Twig\Node\Expression\Variable\AssignContextVariable
+                      attributes:
+                        name: 'groups'
+                        ignore_strict_check: false
+                        always_defined: false
+                values: Twig\Node\Nodes
+                  nodes:
+                    0: Twig\Node\Expression\ArrayExpression
+            1: Twig\Node\ForNode
+              tag: for
+              attributes:
+                with_loop: false
+              nodes:
+                key_target: Twig\Node\Expression\Variable\AssignContextVariable
+                  attributes:
+                    name: '_key'
+                    ignore_strict_check: false
+                    always_defined: true
+                value_target: Twig\Node\Expression\Variable\AssignContextVariable
+                  attributes:
+                    name: 'item'
+                    ignore_strict_check: false
+                    always_defined: true
+                seq: Twig\Node\Expression\Variable\ContextVariable
+                  attributes:
+                    name: 'items'
+                    ignore_strict_check: false
+                    always_defined: false
+                body: Twig\Node\Nodes
+                  nodes:
+                    0: Twig\Node\Nodes
+                      nodes:
+                        0: Twig\Node\SetNode
+                          tag: set
+                          attributes:
+                            capture: false
+                            safe: false
+                          nodes:
+                            names: Twig\Node\Nodes
+                              nodes:
+                                0: Twig\Node\Expression\Variable\AssignContextVariable
+                                  attributes:
+                                    name: \Closure
+                                    ignore_strict_check: false
+                                    always_defined: false
+                            values: Twig\Node\Nodes
+                              nodes:
+                                0: Twig\Node\Expression\GetAttrExpression
+                                  attributes:
+                                    type: 'any'
+                                    ignore_strict_check: false
+                                    optimizable: true
+                                    null_safe: false
+                                    is_short_circuited: false
+                                    var_name: NULL
+                                  nodes:
+                                    node: Twig\Node\Expression\Variable\ContextVariable
+                                      attributes:
+                                        name: 'item'
+                                        ignore_strict_check: false
+                                        always_defined: true
+                                    attribute: Twig\Node\Expression\ConstantExpression
+                                      attributes:
+                                        value: 'category'
+                                    arguments: Twig\Node\Expression\ArrayExpression
+                        1: Twig\Node\SetNode
+                          tag: set
+                          attributes:
+                            capture: false
+                            safe: false
+                          nodes:
+                            names: Twig\Node\Nodes
+                              nodes:
+                                0: Twig\Node\Expression\Variable\AssignContextVariable
+                                  attributes:
+                                    name: 'groups'
+                                    ignore_strict_check: false
+                                    always_defined: false
+                            values: Twig\Node\Nodes
+                              nodes:
+                                0: Twig\Node\Expression\FilterExpression
+                                  attributes:
+                                    name: 'merge'
+                                    type: 'filter'
+                                    twig_callable: Twig\TwigFilter(merge)
+                                  nodes:
+                                    node: Twig\Node\Expression\Variable\ContextVariable
+                                      attributes:
+                                        name: 'groups'
+                                        ignore_strict_check: false
+                                        always_defined: false
+                                    filter: Twig\Node\Expression\ConstantExpression
+                                      attributes:
+                                        value: 'merge'
+                                    arguments: Twig\Node\Nodes
+                                      nodes:
+                                        0: Twig\Node\Expression\ArrayExpression
+                                          nodes:
+                                            0: Twig\Node\Expression\Variable\ContextVariable
+                                              attributes:
+                                                name: \Closure
+                                                ignore_strict_check: false
+                                                always_defined: false
+                                            1: Twig\Node\Expression\Ternary\ConditionalTernary
+                                              attributes:
+                                                with_parentheses: true
+                                              nodes:
+                                                test: Twig\Node\Expression\Test\DefinedTest
+                                                  attributes:
+                                                    name: \Closure
+                                                    type: 'test'
+                                                    twig_callable: Twig\TwigTest(defined)
+                                                  nodes:
+                                                    node: Twig\Node\Expression\GetAttrExpression
+                                                      attributes:
+                                                        type: 'array'
+                                                        ignore_strict_check: false
+                                                        optimizable: true
+                                                        null_safe: false
+                                                        is_short_circuited: false
+                                                        var_name: NULL
+                                                      nodes:
+                                                        node: Twig\Node\Expression\Variable\ContextVariable
+                                                          attributes:
+                                                            name: 'groups'
+                                                            ignore_strict_check: false
+                                                            always_defined: false
+                                                        attribute: Twig\Node\Expression\Variable\ContextVariable
+                                                          attributes:
+                                                            name: \Closure
+                                                            ignore_strict_check: false
+                                                            always_defined: false
+                                                        arguments: Twig\Node\Expression\ArrayExpression
+                                                left: Twig\Node\Expression\FilterExpression
+                                                  attributes:
+                                                    name: 'merge'
+                                                    type: 'filter'
+                                                    twig_callable: Twig\TwigFilter(merge)
+                                                  nodes:
+                                                    node: Twig\Node\Expression\GetAttrExpression
+                                                      attributes:
+                                                        type: 'array'
+                                                        ignore_strict_check: false
+                                                        optimizable: true
+                                                        null_safe: false
+                                                        is_short_circuited: false
+                                                        var_name: NULL
+                                                      nodes:
+                                                        node: Twig\Node\Expression\Variable\ContextVariable
+                                                          attributes:
+                                                            name: 'groups'
+                                                            ignore_strict_check: false
+                                                            always_defined: false
+                                                        attribute: Twig\Node\Expression\Variable\ContextVariable
+                                                          attributes:
+                                                            name: \Closure
+                                                            ignore_strict_check: false
+                                                            always_defined: false
+                                                        arguments: Twig\Node\Expression\ArrayExpression
+                                                    filter: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: 'merge'
+                                                    arguments: Twig\Node\Nodes
+                                                      nodes:
+                                                        0: Twig\Node\Expression\ArrayExpression
+                                                          nodes:
+                                                            0: Twig\Node\Expression\ConstantExpression
+                                                              attributes:
+                                                                value: 0
+                                                            1: Twig\Node\Expression\Variable\ContextVariable
+                                                              attributes:
+                                                                name: 'item'
+                                                                ignore_strict_check: false
+                                                                always_defined: true
+                                                right: Twig\Node\Expression\ArrayExpression
+                                                  nodes:
+                                                    0: Twig\Node\Expression\ConstantExpression
+                                                      attributes:
+                                                        value: 0
+                                                    1: Twig\Node\Expression\Variable\ContextVariable
+                                                      attributes:
+                                                        name: 'item'
+                                                        ignore_strict_check: false
+                                                        always_defined: true
+                    1: Twig\Node\ForLoopNode
+                      attributes:
+                        with_loop: false
+                        ifexpr: false
+                        else: false
+            2: Twig\Node\ForNode
+              tag: for
+              attributes:
+                with_loop: false
+              nodes:
+                key_target: Twig\Node\Expression\Variable\AssignContextVariable
+                  attributes:
+                    name: 'name'
+                    ignore_strict_check: false
+                    always_defined: true
+                value_target: Twig\Node\Expression\Variable\AssignContextVariable
+                  attributes:
+                    name: 'group'
+                    ignore_strict_check: false
+                    always_defined: true
+                seq: Twig\Node\Expression\Variable\ContextVariable
+                  attributes:
+                    name: 'groups'
+                    ignore_strict_check: false
+                    always_defined: false
+                body: Twig\Node\Nodes
+                  nodes:
+                    0: Twig\Node\Nodes
+                      nodes:
+                        0: Twig\Node\TextNode
+                          attributes:
+                            data: '<h2>'
+                        1: Twig\Node\PrintNode
+                          nodes:
+                            expr: Twig\Node\Expression\FilterExpression
+                              attributes:
+                                name: 'escape'
+                                type: 'filter'
+                                twig_callable: Twig\TwigFilter(escape)
+                              nodes:
+                                node: Twig\Node\Expression\Variable\ContextVariable
+                                  attributes:
+                                    name: 'name'
+                                    ignore_strict_check: false
+                                    always_defined: true
+                                filter: Twig\Node\Expression\ConstantExpression
+                                  attributes:
+                                    value: 'escape'
+                                arguments: Twig\Node\Nodes
+                                  nodes:
+                                    0: Twig\Node\Expression\ConstantExpression
+                                      attributes:
+                                        value: 'html'
+                                    1: Twig\Node\Expression\ConstantExpression
+                                      attributes:
+                                        value: NULL
+                                    2: Twig\Node\Expression\ConstantExpression
+                                      attributes:
+                                        value: true
+                        2: Twig\Node\TextNode
+                          attributes:
+                            data: '</h2>'
+                        3: Twig\Node\ForNode
+                          tag: for
+                          attributes:
+                            with_loop: false
+                          nodes:
+                            key_target: Twig\Node\Expression\Variable\AssignContextVariable
+                              attributes:
+                                name: '_key'
+                                ignore_strict_check: false
+                                always_defined: true
+                            value_target: Twig\Node\Expression\Variable\AssignContextVariable
+                              attributes:
+                                name: 'item'
+                                ignore_strict_check: false
+                                always_defined: true
+                            seq: Twig\Node\Expression\Variable\ContextVariable
+                              attributes:
+                                name: 'group'
+                                ignore_strict_check: false
+                                always_defined: true
+                            body: Twig\Node\Nodes
+                              nodes:
+                                0: Twig\Node\PrintNode
+                                  nodes:
+                                    expr: Twig\Node\Expression\FilterExpression
+                                      attributes:
+                                        name: 'escape'
+                                        type: 'filter'
+                                        twig_callable: Twig\TwigFilter(escape)
+                                      nodes:
+                                        node: Twig\Node\Expression\GetAttrExpression
+                                          attributes:
+                                            type: 'any'
+                                            ignore_strict_check: false
+                                            optimizable: true
+                                            null_safe: false
+                                            is_short_circuited: false
+                                            var_name: NULL
+                                          nodes:
+                                            node: Twig\Node\Expression\Variable\ContextVariable
+                                              attributes:
+                                                name: 'item'
+                                                ignore_strict_check: false
+                                                always_defined: true
+                                            attribute: Twig\Node\Expression\ConstantExpression
+                                              attributes:
+                                                value: 'name'
+                                            arguments: Twig\Node\Expression\ArrayExpression
+                                        filter: Twig\Node\Expression\ConstantExpression
+                                          attributes:
+                                            value: 'escape'
+                                        arguments: Twig\Node\Nodes
+                                          nodes:
+                                            0: Twig\Node\Expression\ConstantExpression
+                                              attributes:
+                                                value: 'html'
+                                            1: Twig\Node\Expression\ConstantExpression
+                                              attributes:
+                                                value: NULL
+                                            2: Twig\Node\Expression\ConstantExpression
+                                              attributes:
+                                                value: true
+                                1: Twig\Node\ForLoopNode
+                                  attributes:
+                                    with_loop: false
+                                    ifexpr: false
+                                    else: false
+                    1: Twig\Node\ForLoopNode
+                      attributes:
+                        with_loop: false
+                        ifexpr: false
+                        else: false
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

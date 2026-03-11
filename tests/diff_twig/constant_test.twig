@@ -1,0 +1,7 @@
+{# Constant test #}
+{% if value is constant('DATE_ATOM') %}
+is date constant
+{% endif %}
+{% if value is constant('App\\MyClass::CONST', 'App\\MyClass') %}
+is class constant
+{% endif %}

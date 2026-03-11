@@ -1,0 +1,3 @@
+{# Filter - reduce #}
+{{ [1,2,3]|reduce((carry, v) => carry + v) }}
+{{ items|reduce((carry, item) => carry ~ item, '') }}

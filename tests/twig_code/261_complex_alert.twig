@@ -1,0 +1,1 @@
+{% macro alert(type, message, dismissible) %}{% set classes = ["alert", "alert-" ~ type] %}{% if dismissible %}{% set classes = classes|merge(["alert-dismissible"]) %}{% endif %}<div class="{{ classes|join(' ') }}" role="alert">{% if dismissible %}<button type="button" class="close">&times;</button>{% endif %}{{ message|raw }}</div>{% endmacro %}

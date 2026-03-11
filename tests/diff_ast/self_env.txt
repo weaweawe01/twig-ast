@@ -1,0 +1,30 @@
+Twig\Node\ModuleNode
+  attributes:
+    index: NULL
+    embedded_templates: Twig\Node\EmptyNode
+  nodes:
+    body: Twig\Node\BodyNode
+            nodes:
+              0: Twig\Node\Nodes
+                   nodes:
+                     0: Twig\Node\PrintNode
+                          nodes:
+                            expr: Twig\Node\Expression\MacroReferenceExpression
+                                    attributes:
+                                      name: 'macro_env'
+                                    nodes:
+                                      template: Twig\Node\Expression\Variable\TemplateVariable
+                                                  attributes:
+                                                    name: '_self'
+                                      arguments: Twig\Node\Expression\ArrayExpression
+                     1: Twig\Node\TextNode
+                          attributes:
+                            data: ''
+    blocks: Twig\Node\EmptyNode
+    macros: Twig\Node\EmptyNode
+    traits: Twig\Node\EmptyNode
+    display_start: Twig\Node\Nodes
+    display_end: Twig\Node\Nodes
+    constructor_start: Twig\Node\Nodes
+    constructor_end: Twig\Node\Nodes
+    class_end: Twig\Node\Nodes

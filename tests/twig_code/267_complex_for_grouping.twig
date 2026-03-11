@@ -1,0 +1,1 @@
+{% set groups = {} %}{% for item in items %}{% set key = item.category %}{% set groups = groups|merge({(key): (groups[key] is defined ? groups[key]|merge([item]) : [item])}) %}{% endfor %}{% for name, group in groups %}<h2>{{ name }}</h2>{% for item in group %}{{ item.name }}{% endfor %}{% endfor %}

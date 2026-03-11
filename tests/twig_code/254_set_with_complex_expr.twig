@@ -1,0 +1,5 @@
+{% set stats = {
+    total: items|length,
+    active: items|filter(v => v.active)|length,
+    avg_price: items|reduce((c, v) => c + v.price, 0) / (items|length ?: 1)
+} %}{{ stats|json_encode }}

@@ -1,0 +1,1 @@
+{% macro li(text) %}<li>{{ text }}</li>{% endmacro %}{% macro ul(items) %}<ul>{% for item in items %}{{ _self.li(item) }}{% endfor %}</ul>{% endmacro %}{{ _self.ul(["a","b","c"]) }}

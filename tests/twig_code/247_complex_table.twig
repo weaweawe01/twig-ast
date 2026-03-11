@@ -1,0 +1,1 @@
+<table>{% for row in data %}{% if loop.first %}<thead><tr>{% for key in row|keys %}<th>{{ key|title }}</th>{% endfor %}</tr></thead><tbody>{% endif %}<tr>{% for val in row %}<td>{{ val }}</td>{% endfor %}</tr>{% if loop.last %}</tbody>{% endif %}{% endfor %}</table>
